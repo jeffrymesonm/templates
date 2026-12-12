@@ -6,7 +6,7 @@ Reglas para que todos los templates se adapten igual. Si un template necesita al
 
 | Tipo | Origen | Cómo se edita |
 |---|---|---|
-| **HTML estático** | `github-templates` (8) | HTML, CSS y JS escritos a mano: se edita todo |
+| **HTML estático** | `github-templates` (ninguno ahora: ver `DUPLICADOS.md`) | HTML, CSS y JS escritos a mano: se edita todo |
 | **Build compilado de React** | `webild` | Contenido y orden de las secciones en `assets/page.js`; el interior de cada sección está compilado |
 
 Cada carpeta funciona sola: no se mezclan templates ni se comparten archivos entre ellos.
@@ -39,7 +39,7 @@ templates/<id>/
     ├── index-*.js             # entrada parcheada: monta solo esta página
     ├── preload-helper-*.js    # parcheado: carga relativa a su carpeta (funciona en subcarpetas)
     ├── libraryData-*.js       # módulo vacío (sustituye al catálogo interno de Webild)
-    └── media/                 # placeholders con el mismo nombre, formato y medidas que los originales
+    └── media/                 # fotos de muestra (ver CREDITOS.md) con el mismo nombre, formato y medidas que los originales
 ```
 
 - Necesita servidor HTTP (módulos ES); no funciona con doble clic (`file://`).
@@ -79,7 +79,12 @@ Todo dato del negocio es un valor de ejemplo fácil de encontrar. Al adaptar un 
 
 ## Imágenes y vídeos
 
-- Cada placeholder SVG conserva el nombre base, las medidas y el color medio de la foto original, y muestra
+- **Templates de Webild:** las imágenes de `assets/media/` son fotos de muestra de [Openverse](https://openverse.org)
+  (CC0, dominio público o CC BY), recortadas al mismo nombre, formato y medidas que la imagen original. Los recortes
+  con transparencia conservan su silueta. Cada template lista la procedencia de cada foto en `CREDITOS.md`. Las
+  texturas técnicas (ruido, matcaps, mapas de normales), los logotipos y los iconos siguen como placeholder.
+  Antes de entregar un sitio, sustituye las fotos por otras del negocio: mismo nombre, formato y medidas.
+- **Templates estáticos** (ahora no queda ninguno en la biblioteca): cada placeholder SVG conserva el nombre base, las medidas y el color medio de la foto original, y muestra
   sus medidas en el centro (`hero · 2400×1350`). Sustitúyelo por una imagen propia con la misma proporción
   (formato recomendado: WebP) y actualiza la extensión en `index.html`.
 - Los vídeos de ejemplo son degradados en movimiento con la misma resolución, fps y duración. Los heroes

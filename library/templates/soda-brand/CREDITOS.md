@@ -1,0 +1,51 @@
+# Créditos de las fotos de muestra
+
+Las fotos de `assets/media/` son **de muestra**: se descargaron de [Openverse](https://openverse.org) el 2026-12-11
+para que el template se vea completo. Todas tienen licencia CC0, dominio público o CC BY, que permiten el uso
+comercial. Las CC BY exigen citar al autor mientras se usen. Antes de entregar un sitio a un cliente, sustitúyelas
+por fotos propias del negocio con el mismo nombre, formato y medidas.
+
+| Archivo (en `assets/media/`) | Foto original | Autor | Licencia |
+|---|---|---|---|
+| `image-01.webp` | [Cupoftea Lemon](https://stocksnap.io/photo/cupoftea-lemon-RGK6MWAYJK) | Studio 7042 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-berry-card.webp` | [Lake Bled, Slovenia, lemonade, drinks, summer](https://wordpress.org/photos/photo/56762f0bec/) | Ioana | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-berry-ice.webp` | [Strawberry Fruit](https://stocksnap.io/photo/strawberry-fruit-T3YII8WWYO) | %u0130rem%20T%FCrk | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-berry-studio.webp` | [Breakfast spread on a wooden table with eggs, bacon, green beans, fried plantains, fresh fruit, a bacon croissant sandwich, and a pink iced drink with lime, served with gold utensils in a cozy rustic setting.](https://wordpress.org/photos/photo/3566a532e6/) | Samana Budhathoki | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-gold-can.webp` | [Close-up view of water cascading down a textured wall, creating a shimmering and sparkling effect as the sunlight hits the droplets.](https://wordpress.org/photos/photo/467673110a/) | Luis Rull | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-guava-card.webp` | [Smoothie A plastic cup filled with smoothie beverage and a straw is placed on a wooden table.](https://wordpress.org/photos/photo/50367c66ec/) | Chetan Satasiya | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-guava-ice.webp` | [Fresh and vibrant, this green mint lemonade on a wooden tray is both refreshing and packed with nutrients.](https://wordpress.org/photos/photo/25697c4e9b/) | Abishkaar Chettri | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-guava-studio.webp` | [Food Eat](https://stocksnap.io/photo/food-eat-2YZVM9K63J) | Brooke Lark | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-lemon-card.webp` | [Glass Icecubes](https://stocksnap.io/photo/glass-icecubes-H347U6COZU) | Leeroy | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-lemon-ice.webp` | [Fresh green grass blades covered with sparkling water droplets in a natural garden.](https://wordpress.org/photos/photo/796b0293d5/) | Junayed Talha | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-lemon-studio.webp` | [Juice Smoothy](https://stocksnap.io/photo/juice-smoothy-BNCZWVYVMQ) | Burst | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-bg1.webp` | [Three cups of blueberry lemonade](https://wordpress.org/photos/photo/81261fb056/) | mdburnette | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-bg2.webp` | [Fruit juices](https://wordpress.org/photos/photo/3866526821/) | Sithara Koramparambil | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-bg3.webp` | [Ice Icedtea](https://stocksnap.io/photo/ice-icedtea-OZ62TKEUKS) | Peter Belch | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-h1.webp` | [A calm lake with a white swan-shaped pedal boat on sparkling water. Snow-capped mountains rise in the background under a clear blue sky, with trees and small buildings along the shore.](https://wordpress.org/photos/photo/212698c291/) | Atikul Islam | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-h2.webp` | [Smoothies Drinks](https://stocksnap.io/photo/smoothies-drinks-8CEA601549) | Skitter Photo | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-testimonial-h3.webp` | [Lemon Water](https://stocksnap.io/photo/lemon-water-O1HJS7EOAJ) | Healthy Living | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-variety-card.webp` | [Fruits Orange](https://stocksnap.io/photo/fruits-orange-3LKSND9M5T) | Luke Michael | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-variety-ice.webp` | [Iced Coffee](https://stocksnap.io/photo/iced-coffee-7LIWOMRNBZ) | null | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `img/product-variety-studio.webp` | [A bright red gerbera daisy flower decorated with sparkling water droplets. Gerbera daisies are popular ornamental flowers known for their vibrant colors and attractive appearance.](https://wordpress.org/photos/photo/1566a390b4/) | Shaddam Hossain | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/image-01.webp` | [Tree Ripe Satsuma Mandarin Orange Citrus Fruit](https://wordpress.org/photos/photo/15361f9890/) | Jennifer Bourn | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-berry-card.webp` | [Pink smoothie with reddish swirls in a glass with a straw, on a wooden table with a green geometric-patterned wall behind.](https://wordpress.org/photos/photo/9866aace6b/) | Manjil Aryal | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-berry-ice.webp` | [Fish & Chips with salad and a Lemonade – Maafushi Island](https://wordpress.org/photos/photo/34566eb29a/) | Robert Biswas | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-berry-studio.webp` | [Drink Beverage](https://stocksnap.io/photo/drink-beverage-7SKKID2EPP) | Julia D'Alkmin | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-guava-card.webp` | [Still Items](https://stocksnap.io/photo/still-items-8TRDBDNVUQ) | frank mckenna | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-guava-ice.webp` | [A close-up view of cascading water creating a misty effect as it flows over a rocky surface, with droplets sparkling in the ligh](https://wordpress.org/photos/photo/32268d3a92/) | season321 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-guava-studio.webp` | [A piña colada smoothie at the pool in Castronuño, Valladolid.](https://wordpress.org/photos/photo/26068acb40/) | Alejandro Cader | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-lemon-card.webp` | [Two glasses of green mint lemonade, topped with lemon and mint—one with a pink straw, the other blue—sitting on a wooden table.](https://wordpress.org/photos/photo/58168b1383/) | Alina Kakshapati | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-lemon-ice.webp` | [Food Fruits](https://stocksnap.io/photo/food-fruits-SFJPODPJY4) | Kristina Paukshtite | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-lemon-studio.webp` | [Two layered iced drinks in hexagonal glasses – one coffee with a gold straw and one iced tea with mint and orange, sit on a textured mat in a bright, sunlit café.](https://wordpress.org/photos/photo/3236a15c77/) | Tilak Bahadur Karki | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-bg1.webp` | [Reflection Water](https://stocksnap.io/photo/reflection-water-RPTE9LF9XP) | Nature Backgrounds | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-bg2.webp` | [Fruit Smoothie](https://stocksnap.io/photo/fruit-smoothie-HWFUPZEHMO) | Patryk Dziejma | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-bg3.webp` | [two cookies on a napkin on a small table, with a cup of lemonade, under a spotlight.](https://wordpress.org/photos/photo/47664668af/) | Topher | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-h1.webp` | [Breakfast Coffee](https://stocksnap.io/photo/breakfast-coffee-CB9BPBBWMD) | Photo Mix | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-h2.webp` | [Still Items](https://stocksnap.io/photo/still-items-93PKB8ZQ6B) | Brandon Morgan | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-testimonial-h3.webp` | [Sea Ocean](https://stocksnap.io/photo/sea-ocean-MWSVZ9XPTV) | Kristopher Roller | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-variety-card.webp` | [Pink strawberry smoothie with a fresh strawberry slice beside a yellow seeded drink on a wooden table.](https://wordpress.org/photos/photo/6416a57141/) | diegolopez97 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-variety-ice.webp` | [Green mint lemonade in a clear glass on a wooden table.](https://wordpress.org/photos/photo/196aacf542/) | Uttkrista Chhetri | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-03/product-variety-studio.webp` | [Fruit Juice](https://stocksnap.io/photo/fruit-juice-11R4FGG7CI) | Freestocks.org | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-06/product-berry.webp` | [A round woven platter lined with a green banana leaf showcases a ring of pan-fried momos, a side of chili-sautéed meat with onions and bell peppers, and a central bowl of red tomato chutney, accompanied by three refreshing iced drinks on a wooden table.](https://wordpress.org/photos/photo/4946a2a5d3/) | Tilak Bahadur Karki | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-06/product-guava.webp` | [Grilled chicken burger topped with melted cheese, barbecue sauce, and sliced red onion, served with a fresh lettuce and tomato salad on a tray, alongside a glass of sparkling water.](https://wordpress.org/photos/photo/1156ac4e93/) | Swetha B Chandran | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `set-06/product-lemon.webp` | [Fruits Smoothy](https://stocksnap.io/photo/fruits-smoothy-B7CBYNNKVF) | Jakub Kapusnak | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |

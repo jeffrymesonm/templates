@@ -118,7 +118,9 @@ Tipografías:
 
 ## Recursos que deben sustituirse
 
-Todos son placeholders con el mismo nombre, formato y medidas que el original: color medio, aspas y etiqueta.
+Las imágenes son fotos de muestra de Openverse con el mismo nombre, formato y medidas que el original (los recortes
+conservan su silueta). La procedencia y la licencia de cada una están en [`CREDITOS.md`](CREDITOS.md). Los vídeos,
+logotipos, iconos y texturas técnicas siguen siendo placeholders: color medio, aspas y etiqueta.
 
 | Archivo | Medidas / tipo |
 |---|---|

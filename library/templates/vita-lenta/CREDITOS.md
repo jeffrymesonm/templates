@@ -1,0 +1,42 @@
+# Créditos de las fotos de muestra
+
+Las fotos de `assets/media/` son **de muestra**: se descargaron de [Openverse](https://openverse.org) el 2026-12-11
+para que el template se vea completo. Todas tienen licencia CC0, dominio público o CC BY, que permiten el uso
+comercial. Las CC BY exigen citar al autor mientras se usen. Antes de entregar un sitio a un cliente, sustitúyelas
+por fotos propias del negocio con el mismo nombre, formato y medidas.
+
+| Archivo (en `assets/media/`) | Foto original | Autor | Licencia |
+|---|---|---|---|
+| `image-01-1600.webp`, `image-01-800.webp` | [Food Chef](https://stocksnap.io/photo/food-chef-70RXKSHZDO) | Matt Bango | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-02-1600.webp`, `image-02-800.webp` | [A modern, stylish restaurant interior with round tables surrounded by comfortable chairs. Tables are set with placemats, cutlery, and glassware. Natural light is streaming in from large windows, illuminating the polished wooden floor.](https://wordpress.org/photos/photo/95867dd383/) | Nilo Velez | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-03-1600.webp`, `image-03-800.webp` | [Pasta Dish](https://stocksnap.io/photo/pasta-dish-ESKJLVMYAG) | Tim Sullivan | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-04-1600.webp`, `image-04-800.webp` | [Pasta Food](https://stocksnap.io/photo/pasta-food-AT8N993IPO) | Brooke Lark | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-05-1600.webp`, `image-05-800.webp` | [Italian food, gnocchi](https://wordpress.org/photos/photo/92166d2334/) | Ericka Barboza | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-06-1600.webp`, `image-06-800.webp` | [Food Meat](https://stocksnap.io/photo/food-meat-MS2ZYOUH8W) | Sasha%20%u2022%20Instagram.com/sanfrancisco | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-07-1600.webp`, `image-07-800.webp` | [A spacious restaurant interior with a high ceiling adorned with decorative elements. The ceiling features wavy fabric panels in shades of beige and dark colors, creating a dynamic visual effect. Hanging from the ceiling are unique woven pendant lights that emit a warm glow, complemented by circular lights in a cluster. Numerous tables with simple modern design are arranged neatly across the floor, each set with water bottles and condiments. At the far end of the space, a large screen displays a vivid image, and a well-stocked bar is lined with shelves showcasing various bottles. Lush green plants are positioned throughout, adding a touch of nature to the ambiance. The overall atmosphere appears inviting and lively, suggesting a social gathering place.](https://wordpress.org/photos/photo/9836ac78c3/) | Swetha B Chandran | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-08-1600.webp`, `image-08-800.webp` | [Truffel chicken alfredo pasta dish](https://wordpress.org/photos/photo/7276329e1a/) | ChrisEdwardsCE | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-09-1600.webp`, `image-09-800.webp` | [Pasta Food](https://stocksnap.io/photo/pasta-food-MBQ873BZD1) | Janko Ferlic | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-10-1600.webp`, `image-10-800.webp` | [Spaghetti Tomato](https://stocksnap.io/photo/spaghetti-tomato-2HEQC6X2DF) | Lisa Fotios | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-11-1600.webp`, `image-11-800.webp` | [Steak Asparagus](https://stocksnap.io/photo/steak-asparagus-JMJZKYXUWD) | Snapwire | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-12-1600.webp`, `image-12-800.webp` | [A cozy restaurant interior featuring wooden tables and chairs arranged neatly in front of a large window that offers a view of rolling hills.](https://wordpress.org/photos/photo/852693837c/) | Olesja Debrova | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-13-1600.webp`, `image-13-800.webp` | [Free spaghetti image](https://www.rawpixel.com/image/5927955/photo-image-public-domain-food-free) | Desconocido | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-14-1600.webp`, `image-14-800.webp` | [Woman Pizza](https://stocksnap.io/photo/woman-pizza-FSYENT8IIW) | Bruce Mars | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-15.webp` | [Oldman Portrait](https://stocksnap.io/photo/oldman-portrait-TTOM5R7SFF) | George Desipris | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-16-1600.webp`, `image-16-800.webp` | [Pasta Spinach](https://stocksnap.io/photo/pasta-spinach-NXL6EIMMXW) | Daria Shevtsova | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-17-1600.webp`, `image-17-800.webp` | [Food Restaurant](https://stocksnap.io/photo/food-restaurant-1LJRY530IN) | Davide Cantelli | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-18-1600.webp`, `image-18-800.webp` | [A cozy restaurant interior featuring wooden tables and chairs arranged neatly.](https://wordpress.org/photos/photo/86868c398c/) | Manjil Aryal | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-19-1600.webp`, `image-19-800.webp` | [Homemade tortellini (unrequired info: proudly made by myself)](https://wordpress.org/photos/photo/945651d2df/) | Eleonora Anzini | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-20-1600.webp`, `image-20-800.webp` | [Food Photography](https://stocksnap.io/photo/food-photography-C41BF38AB9) | Dave Meier | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-21-1600.webp`, `image-21-800.webp` | [Pastasalad Olives](https://stocksnap.io/photo/pastasalad-olives-UWBB1NOLMD) | Dana Tentis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-22-1600.webp`, `image-22-800.webp` | [Sandwich Food](https://stocksnap.io/photo/sandwich-food-OIWTQD6Y7U) | Kristin Hardwick | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-23-1600.webp`, `image-23-800.webp` | [Lights Lightbulbs](https://stocksnap.io/photo/lights-lightbulbs-G741OMOBO3) | Patrick Tomasso | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-24-1600.webp`, `image-24-800.webp` | [Food from an Italian “fast food” restaurant. Pasta with marinara, steak tartar with fresh vegetables.](https://wordpress.org/photos/photo/5876671d11/) | Topher | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-25-1600.webp`, `image-25-800.webp` | [Restaurant Food](https://stocksnap.io/photo/restaurant-food-47E77904CB) | Jay Wennington | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-26-1600.webp`, `image-26-800.webp` | [Close-up photograph of white spaghetti with sprinkled cheese, herbs and garlic bread. The folded arms of a person on the other side of the table can be seen in the background.](https://wordpress.org/photos/photo/35066acafc/) | Astha Jain | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-27-1600.webp`, `image-27-800.webp` | [Beef Meat](https://stocksnap.io/photo/beef-meat-O5XT48TDV6) | pascal claivaz | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-28-1600.webp`, `image-28-800.webp` | [A stylish restaurant interior with a long row of tables and chairs featuring striped upholstery.](https://wordpress.org/photos/photo/1136852932/) | Anis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-29-1600.webp`, `image-29-800.webp` | [A bowl of indian style noodles with pepper and tomatoes.](https://wordpress.org/photos/photo/96609c8268/) | Jatin | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-30-1600.webp`, `image-30-800.webp` | [Pizza Wine](https://stocksnap.io/photo/pizza-wine-TWG15TEKMZ) | Burst | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-31-1600.webp`, `image-31-800.webp` | [Spaghetti Pasta](https://stocksnap.io/photo/spaghetti-pasta-A06F9A9896) | JESHOOTS.com | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-32-1600.webp`, `image-32-800.webp` | [Seafood Dish](https://stocksnap.io/photo/seafood-dish-WRHZL4AVT0) | Tim Sullivan | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `image-33-1600.webp`, `image-33-800.webp` | [A cozy restaurant interior featuring ornately carved wooden pillars and beams.](https://wordpress.org/photos/photo/99067cfba4/) | Anil Gurung | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |

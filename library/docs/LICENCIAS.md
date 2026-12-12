@@ -41,3 +41,18 @@ tienen licencia. Se hizo así:
 - **Uso:** interno, como punto de partida. **Publicar un sitio con este código compilado es redistribuir código
   de Webild:** para un cliente real, lo seguro es pedir permiso a Webild o reescribir las secciones que se usen.
 - Los 8 templates con equivalente en el repo de GitHub se omitieron por duplicados (ver `DUPLICADOS.md`).
+
+## 3. Fotos de muestra (2026-12-11)
+
+Las imágenes de `templates/<id>/assets/media/` se sustituyeron por fotos de muestra descargadas de
+[Openverse](https://openverse.org), filtradas por licencia: **CC0, marca de dominio público o CC BY**. Las tres
+permiten el uso comercial y la modificación (recortar, redimensionar). Las fuentes son, por este orden de
+preferencia: el directorio de fotos de WordPress, StockSnap, Nappy y las fotos de Rawpixel (CC0), y después
+Flickr y Wikimedia Commons.
+
+- **Atribución:** las fotos CC BY exigen citar al autor y la licencia mientras se usen. `CREDITOS.md`, en la
+  carpeta de cada template, tiene el título, el autor, la licencia y el enlace de cada foto.
+- **Personas y marcas:** algunas fotos muestran personas reconocibles o productos con marca visible. Una licencia
+  CC no sustituye al permiso de la persona retratada ni autoriza el uso de una marca. Por eso son solo de muestra
+  y deben sustituirse por fotos propias antes de publicar el sitio de un cliente.
+- Los vídeos siguen siendo degradados de ejemplo.
