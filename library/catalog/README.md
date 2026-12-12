@@ -2,7 +2,7 @@
 
 > Generado por `tools/build-catalog.cjs` a partir de los README de cada template y de `webild-inventory.json`. No editar a mano.
 
-## Templates disponibles (63)
+## Templates disponibles (54)
 
 | Template | Origen | Categoría | Estilo (resumen) | Idiomas | Secciones |
 |---|---|---|---|---|---|
@@ -14,11 +14,8 @@
 | [`auto-detailing`](../templates/auto-detailing/README.md) — Detallado de autos oscuro | webild | servicios / automoción | oscuro, premium, negro + naranja | en | 10 |
 | [`boutique-hotel`](../templates/boutique-hotel/README.md) — Hotel boutique oscuro | webild | hostelería / turismo | oscuro, lujoso, negro + crema + dorado suave | en | 8 |
 | [`brunch-cafe`](../templates/brunch-cafe/README.md) — Cafetería de brunch | webild | restauración / cafetería | cálido y desenfadado, crema con rojo intenso, serif condensada gigante | en | 10 |
-| [`burger-restaurant`](../templates/burger-restaurant/README.md) — Hamburguesería | github-templates | restaurante | divertido, cartoon, rojo + amarillo + crema | es + en con selector | 9 |
-| [`cafe-restaurant`](../templates/cafe-restaurant/README.md) — Cafetería-restaurante | github-templates | restaurante | cálido, artesanal, crema y marrón café | es + en con selector | 7 |
 | [`cleaning-company`](../templates/cleaning-company/README.md) — Empresa de limpieza estilo lienzo de diseño | webild | servicios / limpieza | claro con cuadrícula de fondo, interfaz de editor de diseño (reglas, marcos con tiradores), tipografía pixelada y manuscrita | en | 10 |
 | [`clothing-brand`](../templates/clothing-brand/README.md) — Marca de ropa con tendedero | webild | tienda / moda | limpio y cálido, fondo blanco + marrón chocolate, tipografía sans compacta y grande | en | 8 |
-| [`construction-company`](../templates/construction-company/README.md) — Empresa de construcción | github-templates | servicios / construcción | oscuro, tarjetas "glass" con radio 24 px, amarillo de obra | es | 12 |
 | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) — Marca de refrescos artesanales | webild | producto / alimentación y bebidas | técnico y gráfico, gris claro con acento naranja, rejilla de líneas finas | en | 11 |
 | [`creative-portfolio`](../templates/creative-portfolio/README.md) — Portafolio de creativo independiente | webild | portafolio / creativos independientes | claro y minimalista, blanco con grises y negro, tipografía sans grande con segunda línea en gris | en | 10 |
 | [`day-spa`](../templates/day-spa/README.md) — Spa y centro de bienestar | webild | salud y bienestar / spa | oscuro y envolvente, degradado violeta y lila con cielo estrellado, tarjetas de cristal (glass) | en | 10 |
@@ -29,9 +26,7 @@
 | [`fine-jewellery`](../templates/fine-jewellery/README.md) — Joyería artesanal de anillos | webild | comercio / joyería y lujo | romántico y delicado, rosa empolvado con marrones, serif de alto contraste en mayúsculas | en | 12 |
 | [`gym`](../templates/gym/README.md) — Gimnasio de fuerza | webild | salud y deporte / gimnasio | contraste alto negro, blanco y amarillo, tipografía condensada en mayúsculas | en | 9 |
 | [`hvac-management`](../templates/hvac-management/README.md) — Empresa de climatización | webild | servicios / hogar | claro, profesional, blanco + azul intenso | en | 11 |
-| [`landscaping-services`](../templates/landscaping-services/README.md) — Paisajismo y jardinería | github-templates | servicios / paisajismo y jardinería | claro y cálido (crema y verde oscuro), tipografía sans compacta, tarjetas redondeadas | es + en con selector | 11 |
 | [`law-firm`](../templates/law-firm/README.md) — Bufete de abogados | webild | servicios profesionales / legal | oscuro y sobrio, casi negro con botones plateados, contraste entre sans condensada en mayúsculas y serif cursiva ("dos voces") | en | 10 |
-| [`luxury-real-estate`](../templates/luxury-real-estate/README.md) — Inmobiliaria de lujo | github-templates | inmobiliaria | editorial, minimalista, cálido (crema + negro + dorado) | es + en con selector | 7 |
 | [`management-consulting`](../templates/management-consulting/README.md) — Consultora de gestión | webild | servicios profesionales / consultoría | oscuro casi negro con acentos azul lavanda, tarjetas de cristal (glassmorphism) y líneas finas, tipografía sans geométrica (onest) | en | 11 |
 | [`marketing-agency`](../templates/marketing-agency/README.md) — Agencia de marketing editorial | webild | creativos / agencia de marketing | minimalista editorial, fondo claro + negro, tipografía sans gigante | en | 8 |
 | [`matcha-cafe`](../templates/matcha-cafe/README.md) — Cafetería con vaso 3D | webild | restaurante / cafetería | fresco y juguetón, verde salvia + verde bosque + blanco, textura de grano | en | 13 |
@@ -46,7 +41,6 @@
 | [`plumber`](../templates/plumber/README.md) — Fontanería con panel de datos | webild | servicios / fontanería y hogar | limpio tipo producto saas, gris azulado claro + gris oscuro + acento lima, tipografía sans fina y grande | en | 11 |
 | [`plumbing-services`](../templates/plumbing-services/README.md) — Fontanería oscura con insignias de confianza | webild | servicios / fontanería y hogar | oscuro azul marino + azul cielo, tipografía sans fuerte, tarjetas con brillo en el borde y fondo con degradados flotantes | en | 9 |
 | [`pro-athlete`](../templates/pro-athlete/README.md) — Deportista profesional: cartas doradas, patrocinios y fundación | webild | Deporte — atleta / marca personal | editorial y de estadio: crema, morado oscuro y dorado, titulares condensados enormes | en | 9 |
-| [`product-showcase`](../templates/product-showcase/README.md) — Escaparate de producto | github-templates | producto | minimalista, gris claro + negro, tarjetas redondeadas | en | 8 |
 | [`property-developer`](../templates/property-developer/README.md) — Promotora inmobiliaria con skyline 3D | webild | inmobiliaria / promoción de obra nueva | cinematográfico y sobrio, escena 3d con niebla, titulares finos y grandes con una parte atenuada | en | 10 |
 | [`racing-driver`](../templates/racing-driver/README.md) — Piloto de carreras | webild | Deporte / marca personal | oscuro y deportivo: negro con rojo de acento, tipografía ancha en mayúsculas combinada con serif condensada, líneas de contorno de fondo | en | 9 |
 | [`real-estate-agency`](../templates/real-estate-agency/README.md) — Agencia inmobiliaria con tarjetas inclinadas | webild | inmobiliaria / agencia | limpio y neutro, gris claro + negro con acento dorado, tipografía sans | en | 11 |
@@ -55,14 +49,11 @@
 | [`roofing-contractor`](../templates/roofing-contractor/README.md) — Empresa de techos y cubiertas | webild | servicios / construcción y hogar | claro y editorial, gris claro con fondo oscuro verde petróleo y acento lima, rejilla de columnas con líneas finas | en | 10 |
 | [`saas-platform`](../templates/saas-platform/README.md) — Landing SaaS oscura con aurora | webild | tecnología / SaaS | tecnológico y oscuro, violeta casi negro + lila, aurora y rayos de luz de fondo | en | 10 |
 | [`saas-product`](../templates/saas-product/README.md) — Producto SaaS con forma 3D | webild | tecnología / SaaS | oscuro con azul eléctrico, forma 3d lacada, etiquetas numeradas en monoespaciada ("01 / features") | en | 12 |
-| [`seaside-hotel`](../templates/seaside-hotel/README.md) — Hotel boutique junto al mar | github-templates | hotel | editorial, elegante, serif + caligrafía | en | 10 |
 | [`soda-brand`](../templates/soda-brand/README.md) — Marca de refrescos con lata 3D | webild | alimentación y bebidas / e-commerce de producto | divertido y de producto, fondo claro con granate profundo y rojo intenso, serif negra muy gruesa en mayúsculas para titulares | en | 12 |
 | [`solar-installer`](../templates/solar-installer/README.md) — Instalador de placas solares | webild | servicios para el hogar / energía | oscuro con acento amarillo lima, terreno de partículas 3d, esquinas de retícula | en | 12 |
-| [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) — Cafetería de especialidad cálida | webild | restaurante / cafetería | cálido y artesanal, crema + marrón café, fondo de aurora suave | en | 11 |
 | [`sports-car-brand`](../templates/sports-car-brand/README.md) — Marca de deportivos con dos modelos en 3D | webild | Automoción / producto de lujo | minimalista de estudio: fondo gris claro, tipografía ancha (saira expandida), mucho aire y el coche 3d como protagonista | en | 11 |
 | [`supplements-brand`](../templates/supplements-brand/README.md) — Marca de suplementos naturales | webild | salud y bienestar / e-commerce de producto | oscuro y natural, degradado de negro a verde musgo con partículas, objetos de cristal brillante | en | 12 |
 | [`travel-agency`](../templates/travel-agency/README.md) — Agencia de viajes de lujo | webild | viajes / turismo | elegante y luminoso, crema + vino oscuro, fotos grandes | en | 10 |
-| [`vip-transport`](../templates/vip-transport/README.md) — Transporte privado VIP | github-templates | transporte | oscuro y tecnológico, acento naranja, tarjetas con pestaña | es | 10 |
 | [`vita-lenta`](../templates/vita-lenta/README.md) — Restaurante italiano editorial | webild | restauración / restaurante | editorial y cálido, fondo crema, tipografía display decorativa (tan pearl) en mayúsculas | en | 13 |
 | [`watch-maison`](../templates/watch-maison/README.md) — Relojería de lujo | webild | comercio / producto de lujo | minimalista y monocromo (grises y negro), tipografía display enorme y fina, mucho aire | en | 12 |
 | [`web-agency`](../templates/web-agency/README.md) — Agencia web oscura con marquesina vertical | webild | Agencia / servicios creativos | oscuro y minimalista, tipografía sans grande, rayos de luz y aurora de fondo | en | 13 |
@@ -80,23 +71,21 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 |---|---|
 | Agencias y estudios | [`marketing-agency`](../templates/marketing-agency/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md) |
 | Automoción | [`auto-detailing`](../templates/auto-detailing/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md) |
-| Hogar, construcción y oficios | [`cleaning-company`](../templates/cleaning-company/README.md), [`construction-company`](../templates/construction-company/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`solar-installer`](../templates/solar-installer/README.md) |
-| Hoteles y viajes | [`boutique-hotel`](../templates/boutique-hotel/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`travel-agency`](../templates/travel-agency/README.md) |
-| Inmobiliaria | [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`property-developer`](../templates/property-developer/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md) |
+| Hogar, construcción y oficios | [`cleaning-company`](../templates/cleaning-company/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`solar-installer`](../templates/solar-installer/README.md) |
+| Hoteles y viajes | [`boutique-hotel`](../templates/boutique-hotel/README.md), [`travel-agency`](../templates/travel-agency/README.md) |
+| Inmobiliaria | [`property-developer`](../templates/property-developer/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | Marca personal | [`creative-portfolio`](../templates/creative-portfolio/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`music-artist`](../templates/music-artist/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`racing-driver`](../templates/racing-driver/README.md) |
-| Marcas y tiendas | [`clothing-brand`](../templates/clothing-brand/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`watch-maison`](../templates/watch-maison/README.md) |
-| Restauración y bebidas | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`vita-lenta`](../templates/vita-lenta/README.md) |
+| Marcas y tiendas | [`clothing-brand`](../templates/clothing-brand/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`watch-maison`](../templates/watch-maison/README.md) |
+| Restauración y bebidas | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`vita-lenta`](../templates/vita-lenta/README.md) |
 | Salud, belleza y bienestar | [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`gym`](../templates/gym/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | Servicios profesionales | [`financial-planning`](../templates/financial-planning/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md) |
 | Tecnología y SaaS | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md) |
-| Transporte | [`vip-transport`](../templates/vip-transport/README.md) |
 
 ### Por tipo de negocio
 
 | Valor | Templates |
 |---|---|
 | abogados independientes | [`law-firm`](../templates/law-firm/README.md) |
-| accesorios | [`product-showcase`](../templates/product-showcase/README.md) |
 | administradores de fincas | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | agencias b2b | [`management-consulting`](../templates/management-consulting/README.md) |
 | agencias de branding | [`web-design-agency`](../templates/web-design-agency/README.md) |
@@ -109,55 +98,42 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | agencias inmobiliarias | [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | agencias no-code | [`ai-consulting`](../templates/ai-consulting/README.md) |
 | agencias web | [`web-agency`](../templates/web-agency/README.md) |
-| agentes independientes | [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md) |
+| agentes independientes | [`real-estate-agency`](../templates/real-estate-agency/README.md) |
 | agentes y brokers independientes | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
-| agroturismo | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | agua con gas | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
 | aguas con gas | [`soda-brand`](../templates/soda-brand/README.md) |
-| alojamiento de playa o montaña | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | alojamientos de experiencias y escapadas | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
-| alquiler de vehículos con conductor | [`vip-transport`](../templates/vip-transport/README.md) |
-| alquiler vacacional premium | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
 | anillos de compromiso y alianzas | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | apis | [`saas-platform`](../templates/saas-platform/README.md) |
 | apps b2b | [`ai-email-platform`](../templates/ai-email-platform/README.md), [`saas-product`](../templates/saas-product/README.md) |
 | apps de gestión para pymes y autónomos | [`accounting-software`](../templates/accounting-software/README.md) |
 | apps de marketing | [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md) |
 | apps web y móviles | [`saas-platform`](../templates/saas-platform/README.md) |
-| arquitectos o constructoras de vivienda unifamiliar | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
 | asesores de inversión inmobiliaria | [`real-estate-agency`](../templates/real-estate-agency/README.md) |
 | asesores y planificadores financieros | [`financial-planning`](../templates/financial-planning/README.md) |
 | asesorías de empresa | [`management-consulting`](../templates/management-consulting/README.md) |
 | asesorías fiscales | [`financial-planning`](../templates/financial-planning/README.md) |
 | asesorías legales y fiscales | [`law-firm`](../templates/law-firm/README.md) |
 | bandas | [`music-artist`](../templates/music-artist/README.md) |
-| bares de comida informal | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
-| bares de desayuno | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | bares de matcha o té | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | básicos y sudaderas | [`clothing-brand`](../templates/clothing-brand/README.md) |
 | bebidas funcionales | [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`soda-brand`](../templates/soda-brand/README.md) |
-| bistrós | [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`vita-lenta`](../templates/vita-lenta/README.md) |
+| bistrós | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | bloggers | [`personal-blogger`](../templates/personal-blogger/README.md) |
 | bodas y familias | [`photography-studio`](../templates/photography-studio/README.md) |
 | boutiques con colecciones por temporada | [`clothing-brand`](../templates/clothing-brand/README.md) |
 | boxes de entrenamiento cruzado | [`gym`](../templates/gym/README.md) |
-| brunch | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
-| cadenas con varios locales | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | cafés de especialidad | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | cafés en lata | [`soda-brand`](../templates/soda-brand/README.md) |
-| cafeterías | [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md) |
+| cafeterías | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | cafeterías con cocina | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | cafeterías de brunch | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
-| cafeterías de especialidad | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | calefacción | [`hvac-management`](../templates/hvac-management/README.md) |
 | calefacción y calderas | [`plumber`](../templates/plumber/README.md) |
 | calentadores y calderas | [`plumbing-services`](../templates/plumbing-services/README.md) |
 | canaletas | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | canalones | [`roofing-company`](../templates/roofing-company/README.md) |
 | cantantes | [`music-artist`](../templates/music-artist/README.md) |
-| casa rural | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
-| casas de té | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
-| casas o villas vacacionales | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | centros de análisis y diagnóstico por imagen | [`medical-clinic`](../templates/medical-clinic/README.md) |
 | centros de bienestar | [`day-spa`](../templates/day-spa/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | centros de bienestar y tratamientos faciales | [`med-spa`](../templates/med-spa/README.md) |
@@ -168,7 +144,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | centros de masaje | [`day-spa`](../templates/day-spa/README.md) |
 | cerveza artesanal | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
 | cervezas artesanas | [`soda-brand`](../templates/soda-brand/README.md) |
-| chofer privado | [`vip-transport`](../templates/vip-transport/README.md) |
 | climatización | [`solar-installer`](../templates/solar-installer/README.md) |
 | clínicas de belleza | [`med-spa`](../templates/med-spa/README.md) |
 | clínicas de estética | [`dental-practice`](../templates/dental-practice/README.md) |
@@ -180,9 +155,7 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | clubes de halterofilia | [`gym`](../templates/gym/README.md) |
 | coaching ejecutivo | [`management-consulting`](../templates/management-consulting/README.md) |
 | comercializadoras de proyectos | [`property-developer`](../templates/property-developer/README.md) |
-| comida rápida | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | conserjería de viajes | [`travel-agency`](../templates/travel-agency/README.md) |
-| constructoras | [`construction-company`](../templates/construction-company/README.md) |
 | constructoras con venta sobre plano | [`property-developer`](../templates/property-developer/README.md) |
 | consultoras de comunicación | [`marketing-agency`](../templates/marketing-agency/README.md) |
 | consultoras de estrategia y operaciones | [`management-consulting`](../templates/management-consulting/README.md) |
@@ -194,7 +167,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | consultores | [`law-firm`](../templates/law-firm/README.md) |
 | consultores de jubilación | [`financial-planning`](../templates/financial-planning/README.md) |
 | consultores independientes | [`management-consulting`](../templates/management-consulting/README.md) |
-| contratistas | [`construction-company`](../templates/construction-company/README.md) |
 | contratistas de exteriores | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | contratistas del hogar | [`roofing-company`](../templates/roofing-company/README.md) |
 | contratistas locales | [`hvac-management`](../templates/hvac-management/README.md) |
@@ -208,8 +180,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | creadores del mundo del deporte | [`pro-athlete`](../templates/pro-athlete/README.md) |
 | crms | [`ai-email-platform`](../templates/ai-email-platform/README.md) |
 | cualquier marca de producto envasado con pocos sabores o variantes | [`soda-brand`](../templates/soda-brand/README.md) |
-| cualquier producto físico con varias variantes | [`product-showcase`](../templates/product-showcase/README.md) |
-| decoración | [`product-showcase`](../templates/product-showcase/README.md) |
 | deportistas de motor y sus marcas personales | [`racing-driver`](../templates/racing-driver/README.md) |
 | deportistas profesionales y universitarios | [`pro-athlete`](../templates/pro-athlete/README.md) |
 | dermatología | [`med-spa`](../templates/med-spa/README.md) |
@@ -234,7 +204,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | empresas de eficiencia energética | [`solar-installer`](../templates/solar-installer/README.md) |
 | empresas de experiencias y escapadas | [`travel-agency`](../templates/travel-agency/README.md) |
 | empresas de limpieza de hogares y oficinas | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| empresas de remodelación | [`construction-company`](../templates/construction-company/README.md) |
 | empresas de tejados y cubiertas | [`roofing-company`](../templates/roofing-company/README.md) |
 | entrenadores de salud | [`wellness-center`](../templates/wellness-center/README.md) |
 | entrenadores personales | [`gym`](../templates/gym/README.md) |
@@ -250,7 +219,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | estudios de entrenamiento funcional | [`gym`](../templates/gym/README.md) |
 | estudios de fotografía de marca y producto | [`photography-studio`](../templates/photography-studio/README.md) |
 | estudios de producto digital | [`web-design-agency`](../templates/web-design-agency/README.md) |
-| excursiones privadas | [`vip-transport`](../templates/vip-transport/README.md) |
 | fabricantes artesanales | [`watch-maison`](../templates/watch-maison/README.md) |
 | fabricantes de vehículos (también eléctricos o motos) | [`sports-car-brand`](../templates/sports-car-brand/README.md) |
 | fachadas y reformas exteriores | [`roofing-company`](../templates/roofing-company/README.md) |
@@ -261,7 +229,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | fisioterapia y recuperación | [`wellness-center`](../templates/wellness-center/README.md) |
 | fontanería | [`hvac-management`](../templates/hvac-management/README.md) |
 | fontaneros | [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md) |
-| food trucks | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | fotógrafos | [`creative-portfolio`](../templates/creative-portfolio/README.md) |
 | fotógrafos aficionados | [`personal-blogger`](../templates/personal-blogger/README.md) |
 | fotógrafos de retrato | [`photography-studio`](../templates/photography-studio/README.md) |
@@ -274,7 +241,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | gestoras de alquileres | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | gestores de patrimonio | [`financial-planning`](../templates/financial-planning/README.md) |
 | gimnasios | [`gym`](../templates/gym/README.md) |
-| hamburgueserías | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | heladerías | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | herbolarios | [`supplements-brand`](../templates/supplements-brand/README.md) |
 | herramientas b2b con panel de control | [`accounting-software`](../templates/accounting-software/README.md) |
@@ -284,7 +250,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | herramientas de ia para vídeo y anuncios | [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md) |
 | herramientas de soporte y help desk | [`saas-product`](../templates/saas-product/README.md) |
 | herramientas para desarrolladores | [`saas-platform`](../templates/saas-platform/README.md) |
-| hotel boutique | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | hoteles boutique | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
 | hoteles con spa | [`day-spa`](../templates/day-spa/README.md) |
 | hoteles spa | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
@@ -292,11 +257,8 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | impermeabilización | [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | implantología | [`dental-practice`](../templates/dental-practice/README.md) |
 | influencers | [`personal-blogger`](../templates/personal-blogger/README.md) |
-| ingeniería civil | [`construction-company`](../templates/construction-company/README.md) |
-| inmobiliarias de lujo | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
 | instaladores de placas solares | [`solar-installer`](../templates/solar-installer/README.md) |
 | integradores de software | [`ai-consulting`](../templates/ai-consulting/README.md) |
-| jardinería | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | joyería o accesorios de lujo | [`perfume-brand`](../templates/perfume-brand/README.md) |
 | joyerías | [`watch-maison`](../templates/watch-maison/README.md) |
 | joyerías y talleres de joyería | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
@@ -309,19 +271,15 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | lanzamientos de un único producto | [`watch-maison`](../templates/watch-maison/README.md) |
 | lavaderos premium | [`auto-detailing`](../templates/auto-detailing/README.md) |
 | lavado de ventanas | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| limpieza de exteriores | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | limpieza profunda y de mudanza | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| limusinas | [`vip-transport`](../templates/vip-transport/README.md) |
 | lodges | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
 | mantenimiento | [`cleaning-company`](../templates/cleaning-company/README.md) |
 | mantenimiento de edificios | [`hvac-management`](../templates/hvac-management/README.md) |
-| mantenimiento de jardines | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | mantenimiento para propietarios y administradores de fincas | [`plumber`](../templates/plumber/README.md) |
 | marcas de accesorios premium | [`watch-maison`](../templates/watch-maison/README.md) |
 | marcas de autor con pocos productos | [`natural-skincare`](../templates/natural-skincare/README.md) |
 | marcas de bebidas con local | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | marcas de cosmética y cuidado de la piel | [`natural-skincare`](../templates/natural-skincare/README.md) |
-| marcas de mobiliario | [`product-showcase`](../templates/product-showcase/README.md) |
 | marcas de perfume y fragancias | [`perfume-brand`](../templates/perfume-brand/README.md) |
 | marcas de refrescos | [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`soda-brand`](../templates/soda-brand/README.md) |
 | marcas de ropa y streetwear | [`clothing-brand`](../templates/clothing-brand/README.md) |
@@ -336,17 +294,12 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | merchandising | [`clothing-brand`](../templates/clothing-brand/README.md) |
 | notarías | [`law-firm`](../templates/law-firm/README.md) |
 | nutricionistas | [`wellness-center`](../templates/wellness-center/README.md) |
-| objetos de diseño | [`product-showcase`](../templates/product-showcase/README.md) |
-| obra comercial | [`construction-company`](../templates/construction-company/README.md) |
 | orfebres | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | organizadores de lunas de miel | [`travel-agency`](../templates/travel-agency/README.md) |
 | ortodoncia | [`dental-practice`](../templates/dental-practice/README.md) |
-| paisajismo | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | panaderías | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | panaderías con barra de bebidas | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
-| panaderías con barra de café | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | panaderías y despensas | [`organic-store`](../templates/organic-store/README.md) |
-| panaderías y pastelerías con mesas | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | pastelerías | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | pediatras | [`medical-clinic`](../templates/medical-clinic/README.md) |
 | pequeñas empresas de mantenimiento | [`plumbing-services`](../templates/plumbing-services/README.md) |
@@ -369,12 +322,11 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | productos por suscripción | [`supplements-brand`](../templates/supplements-brand/README.md) |
 | productos saas | [`saas-product`](../templates/saas-product/README.md) |
 | productos saas b2b | [`ai-company`](../templates/ai-company/README.md) |
-| promotoras | [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md) |
+| promotoras | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | promotoras inmobiliarias | [`property-developer`](../templates/property-developer/README.md) |
 | raperos | [`music-artist`](../templates/music-artist/README.md) |
 | recubrimientos cerámicos | [`auto-detailing`](../templates/auto-detailing/README.md) |
 | recubrimientos cerámicos y film de protección (ppf) | [`detailing-studio`](../templates/detailing-studio/README.md) |
-| reformas | [`construction-company`](../templates/construction-company/README.md) |
 | reformas de baño | [`plumber`](../templates/plumber/README.md) |
 | reformas de baño y cocina | [`plumbing-services`](../templates/plumbing-services/README.md) |
 | reformas del hogar | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
@@ -387,11 +339,8 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | restauración de clásicos | [`detailing-studio`](../templates/detailing-studio/README.md) |
 | restaurantes de autor | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | restaurantes de desayuno | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
-| restaurantes de desayunos con eventos y catering | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | restaurantes italianos | [`vita-lenta`](../templates/vita-lenta/README.md) |
-| riego | [`landscaping-services`](../templates/landscaping-services/README.md) |
-| salones de té | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
-| sandwicherías | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
+| salones de té | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | saunas y baños termales | [`day-spa`](../templates/day-spa/README.md) |
 | sellos discográficos y marcas personales de creadores | [`music-artist`](../templates/music-artist/README.md) |
 | servicios a domicilio con equipo pequeño | [`cleaning-company`](../templates/cleaning-company/README.md) |
@@ -407,16 +356,12 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | suscripciones de comida | [`organic-store`](../templates/organic-store/README.md) |
 | talleres de carrocería y pintura | [`auto-detailing`](../templates/auto-detailing/README.md) |
 | techadores | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
-| tiendas con suscripción mensual de producto | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | tiendas de moda | [`clothing-brand`](../templates/clothing-brand/README.md) |
 | tiendas de nutrición deportiva | [`supplements-brand`](../templates/supplements-brand/README.md) |
 | tiendas de productos orgánicos | [`organic-store`](../templates/organic-store/README.md) |
 | tiendas de regalos premium | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | tiendas online de belleza | [`natural-skincare`](../templates/natural-skincare/README.md) |
-| tostadores de café | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | tour operadores | [`travel-agency`](../templates/travel-agency/README.md) |
-| transporte ejecutivo | [`vip-transport`](../templates/vip-transport/README.md) |
-| traslados al aeropuerto | [`vip-transport`](../templates/vip-transport/README.md) |
 | trattorias | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | urgencias del hogar | [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md) |
 | velas y aromas para el hogar | [`perfume-brand`](../templates/perfume-brand/README.md) |
@@ -426,7 +371,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | viajes de lujo a medida | [`travel-agency`](../templates/travel-agency/README.md) |
 | videógrafos | [`creative-portfolio`](../templates/creative-portfolio/README.md), [`photography-studio`](../templates/photography-studio/README.md) |
 | villas y casas rurales de lujo | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
-| viveros con servicio | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | wrapping | [`detailing-studio`](../templates/detailing-studio/README.md) |
 | zumos | [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`soda-brand`](../templates/soda-brand/README.md) |
 
@@ -434,19 +378,14 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 
 | Valor | Templates |
 |---|---|
-| acento naranja | [`vip-transport`](../templates/vip-transport/README.md) |
 | acentos en letra manuscrita | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | acentos pastel (lila, verde, rosa) | [`photography-studio`](../templates/photography-studio/README.md) |
 | acentos verde | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| amarillo de obra | [`construction-company`](../templates/construction-company/README.md) |
 | animaciones de aparición con desenfoque | [`ai-email-platform`](../templates/ai-email-platform/README.md) |
 | animaciones de desenfoque y revelado | [`vita-lenta`](../templates/vita-lenta/README.md) |
-| animaciones de entrada palabra a palabra | [`construction-company`](../templates/construction-company/README.md) |
 | animaciones lentas | [`law-firm`](../templates/law-firm/README.md) |
-| animaciones suaves | [`accounting-software`](../templates/accounting-software/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
+| animaciones suaves | [`accounting-software`](../templates/accounting-software/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | arcos finos y destellos | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
-| arcos y escenas al scroll | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
-| artesanal | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | aurora y rayos de luz de fondo | [`saas-platform`](../templates/saas-platform/README.md) |
 | azul y amarillo | [`cleaning-company`](../templates/cleaning-company/README.md) |
 | blanco + azul intenso | [`dental-practice`](../templates/dental-practice/README.md), [`hvac-management`](../templates/hvac-management/README.md) |
@@ -455,23 +394,18 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | blanco y amarillo | [`gym`](../templates/gym/README.md) |
 | bloques de color suaves por franja horaria | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | bloques rectos sin redondeo | [`gym`](../templates/gym/README.md) |
-| bordes ondulados | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | botones con brillo | [`saas-platform`](../templates/saas-platform/README.md) |
 | botones con flecha en caja | [`medical-clinic`](../templates/medical-clinic/README.md) |
 | botones en píldora | [`detailing-studio`](../templates/detailing-studio/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | botones en píldora con flecha | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
-| botones en píldora con sombra | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | botones en píldora en mayúsculas | [`marketing-agency`](../templates/marketing-agency/README.md) |
 | botones en píldora y animaciones suaves | [`day-spa`](../templates/day-spa/README.md) |
 | botones rectos | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | brillos difusos en las esquinas | [`creative-portfolio`](../templates/creative-portfolio/README.md) |
-| cálido | [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`med-spa`](../templates/med-spa/README.md) |
-| cálido (crema + negro + dorado) | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
-| cálido y artesanal | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
+| cálido | [`med-spa`](../templates/med-spa/README.md) |
 | cálido y desenfadado | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | caracteres monoespaciados que forman figuras | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
 | cartas brillantes en 3d | [`pro-athlete`](../templates/pro-athlete/README.md) |
-| cartoon | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | casi negro con acento amarillo | [`financial-planning`](../templates/financial-planning/README.md) |
 | casi negro con acento azul | [`accounting-software`](../templates/accounting-software/README.md) |
 | casi negro con botones plateados | [`law-firm`](../templates/law-firm/README.md) |
@@ -480,7 +414,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | cinematográfico y sobrio | [`detailing-studio`](../templates/detailing-studio/README.md), [`property-developer`](../templates/property-developer/README.md) |
 | claro | [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`med-spa`](../templates/med-spa/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md) |
 | claro con cuadrícula de fondo | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| claro y cálido (crema y verde oscuro) | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | claro y editorial | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | claro y lúdico | [`personal-blogger`](../templates/personal-blogger/README.md) |
 | claro y minimalista | [`creative-portfolio`](../templates/creative-portfolio/README.md), [`photography-studio`](../templates/photography-studio/README.md) |
@@ -488,21 +421,16 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | contraste alto negro | [`gym`](../templates/gym/README.md) |
 | contraste entre sans condensada en mayúsculas y serif cursiva ("dos voces") | [`law-firm`](../templates/law-firm/README.md) |
 | coordenadas y etiquetas monoespaciadas | [`solar-installer`](../templates/solar-installer/README.md) |
-| crema + marrón café | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | crema + marrón café + beige | [`natural-skincare`](../templates/natural-skincare/README.md) |
 | crema + verde oliva + marrón tierra | [`organic-store`](../templates/organic-store/README.md) |
 | crema + vino oscuro | [`travel-agency`](../templates/travel-agency/README.md) |
 | crema con rojo intenso | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | crema y dorado | [`music-artist`](../templates/music-artist/README.md) |
-| crema y marrón café | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | degradado de negro a verde musgo con partículas | [`supplements-brand`](../templates/supplements-brand/README.md) |
 | degradado violeta y lila con cielo estrellado | [`day-spa`](../templates/day-spa/README.md) |
-| divertido | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | divertido y de producto | [`soda-brand`](../templates/soda-brand/README.md) |
-| editorial | [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | editorial y cálido | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | editorial y de estadio: crema | [`pro-athlete`](../templates/pro-athlete/README.md) |
-| elegante | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | elegante y luminoso | [`travel-agency`](../templates/travel-agency/README.md) |
 | escena 3d con niebla | [`property-developer`](../templates/property-developer/README.md) |
 | escena 3d y transiciones de color por sabor | [`soda-brand`](../templates/soda-brand/README.md) |
@@ -519,7 +447,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | fondo claro + negro | [`marketing-agency`](../templates/marketing-agency/README.md) |
 | fondo claro con granate profundo y rojo intenso | [`soda-brand`](../templates/soda-brand/README.md) |
 | fondo crema | [`personal-blogger`](../templates/personal-blogger/README.md), [`vita-lenta`](../templates/vita-lenta/README.md) |
-| fondo de aurora suave | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | fondo de curvas de nivel | [`law-firm`](../templates/law-firm/README.md) |
 | fondo de hilos de luz en 3d y animaciones suaves | [`management-consulting`](../templates/management-consulting/README.md) |
 | fondo de rayas finas | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
@@ -528,16 +455,11 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | forma 3d lacada | [`saas-product`](../templates/saas-product/README.md) |
 | formas de arco | [`photography-studio`](../templates/photography-studio/README.md) |
 | foto de fondo a pantalla completa | [`wellness-center`](../templates/wellness-center/README.md) |
-| fotografía a sangre | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
-| fotografía grande | [`product-showcase`](../templates/product-showcase/README.md) |
-| fotos a sangre | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | fotos a sangre con botones blancos redondeados | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
 | fotos amplias y mucho espacio en blanco | [`property-developer`](../templates/property-developer/README.md) |
-| fotos con marco blanco inclinadas | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | fotos grandes | [`travel-agency`](../templates/travel-agency/README.md) |
 | fresco y juguetón | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | gris azulado claro + gris oscuro + acento lima | [`plumber`](../templates/plumber/README.md) |
-| gris claro + negro | [`product-showcase`](../templates/product-showcase/README.md) |
 | gris claro + negro con acento dorado | [`real-estate-agency`](../templates/real-estate-agency/README.md) |
 | gris claro con acento naranja | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
 | gris claro con fondo oscuro verde petróleo y acento lima | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
@@ -551,13 +473,11 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | líneas de contorno de fondo | [`racing-driver`](../templates/racing-driver/README.md) |
 | lujo minimalista | [`perfume-brand`](../templates/perfume-brand/README.md) |
 | lujoso | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
-| marca en letra manuscrita | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | marca en letras gigantes | [`travel-agency`](../templates/travel-agency/README.md) |
 | marcos con esquinas (ticks) | [`medical-clinic`](../templates/medical-clinic/README.md) |
 | marcos de línea discontinua | [`financial-planning`](../templates/financial-planning/README.md) |
 | mayúsculas condensadas | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
-| menú en cortina | [`landscaping-services`](../templates/landscaping-services/README.md) |
-| minimalista | [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`product-showcase`](../templates/product-showcase/README.md) |
+| minimalista | [`natural-skincare`](../templates/natural-skincare/README.md) |
 | minimalista de estudio: fondo gris claro | [`sports-car-brand`](../templates/sports-car-brand/README.md) |
 | minimalista editorial | [`marketing-agency`](../templates/marketing-agency/README.md) |
 | minimalista y claro | [`designer-portfolio`](../templates/designer-portfolio/README.md) |
@@ -580,7 +500,7 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | numeración entre corchetes y botones rectos blancos | [`ai-company`](../templates/ai-company/README.md) |
 | objetos 3d y cuadrícula de fondo | [`web-design-agency`](../templates/web-design-agency/README.md) |
 | objetos de cristal brillante | [`supplements-brand`](../templates/supplements-brand/README.md) |
-| oscuro | [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`construction-company`](../templates/construction-company/README.md) |
+| oscuro | [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md) |
 | oscuro azul marino + azul cielo | [`plumbing-services`](../templates/plumbing-services/README.md) |
 | oscuro casi negro | [`web-design-agency`](../templates/web-design-agency/README.md) |
 | oscuro casi negro + naranja intenso | [`roofing-company`](../templates/roofing-company/README.md) |
@@ -597,9 +517,7 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | oscuro y natural | [`supplements-brand`](../templates/supplements-brand/README.md) |
 | oscuro y sobrio | [`law-firm`](../templates/law-firm/README.md) |
 | oscuro y técnico | [`ai-company`](../templates/ai-company/README.md) |
-| oscuro y tecnológico | [`vip-transport`](../templates/vip-transport/README.md) |
 | oscuro y tipográfico | [`real-estate-broker`](../templates/real-estate-broker/README.md) |
-| paleta crema / azul noche / ciruela | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | paneles de vidrio | [`wellness-center`](../templates/wellness-center/README.md) |
 | partículas luminosas | [`ai-company`](../templates/ai-company/README.md) |
 | partículas y semitonos | [`financial-planning`](../templates/financial-planning/README.md) |
@@ -614,7 +532,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | rejilla de columnas con líneas finas | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | rejilla de columnas de fondo | [`gym`](../templates/gym/README.md) |
 | rejilla de líneas finas | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
-| rojo + amarillo + crema | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | romántico y delicado | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | rosa empolvado + malva | [`med-spa`](../templates/med-spa/README.md) |
 | rosa empolvado con marrones | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
@@ -625,14 +542,11 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | sans grotesca | [`medical-clinic`](../templates/medical-clinic/README.md) |
 | sans inter con la segunda mitad de los titulares en gris | [`accounting-software`](../templates/accounting-software/README.md) |
 | sans redondeada | [`day-spa`](../templates/day-spa/README.md) |
-| serif + caligrafía | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | serif condensada gigante | [`brunch-cafe`](../templates/brunch-cafe/README.md) |
 | serif de alto contraste en mayúsculas | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | serif negra muy gruesa en mayúsculas para titulares | [`soda-brand`](../templates/soda-brand/README.md) |
 | sombras azuladas en los botones | [`ai-email-platform`](../templates/ai-email-platform/README.md) |
-| sombras suaves | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | tarjetas "glass" con bordes suaves | [`web-design-agency`](../templates/web-design-agency/README.md) |
-| tarjetas "glass" con radio 24 px | [`construction-company`](../templates/construction-company/README.md) |
 | tarjetas blancas redondeadas sobre degradado con textura | [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md) |
 | tarjetas blancas redondeadas y fondo con brillo suave en las esquinas | [`perfume-brand`](../templates/perfume-brand/README.md) |
 | tarjetas blancas redondeadas y fondos con brillo suave | [`dental-practice`](../templates/dental-practice/README.md) |
@@ -643,20 +557,17 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | tarjetas con brillo en el borde y animaciones suaves al hacer scroll | [`ai-consulting`](../templates/ai-consulting/README.md) |
 | tarjetas con brillo en el borde y fondo con degradados flotantes | [`plumbing-services`](../templates/plumbing-services/README.md) |
 | tarjetas con efecto cristal y bordes muy redondeados | [`med-spa`](../templates/med-spa/README.md) |
-| tarjetas con pestaña | [`vip-transport`](../templates/vip-transport/README.md) |
 | tarjetas de cristal (glass) | [`day-spa`](../templates/day-spa/README.md), [`supplements-brand`](../templates/supplements-brand/README.md) |
 | tarjetas de cristal (glassmorphism) y líneas finas | [`management-consulting`](../templates/management-consulting/README.md) |
 | tarjetas de interfaz sobre degradado fluido | [`accounting-software`](../templates/accounting-software/README.md) |
-| tarjetas de vidrio | [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md) |
 | tarjetas oscuras redondeadas y datos flotantes sobre la imagen | [`roofing-company`](../templates/roofing-company/README.md) |
-| tarjetas redondeadas | [`creative-portfolio`](../templates/creative-portfolio/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| tarjetas redondeadas | [`creative-portfolio`](../templates/creative-portfolio/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | tarjetas redondeadas con sombra suave | [`designer-portfolio`](../templates/designer-portfolio/README.md) |
 | tarjetas redondeadas con vidrio esmerilado | [`auto-detailing`](../templates/auto-detailing/README.md) |
 | tarjetas redondeadas y fondo de barras con degradado | [`real-estate-agency`](../templates/real-estate-agency/README.md) |
 | tarjetas suaves con bordes redondeados | [`natural-skincare`](../templates/natural-skincare/README.md) |
 | tarjetas tipo bandeja | [`plumber`](../templates/plumber/README.md) |
 | tarjetas tipo foto polaroid | [`clothing-brand`](../templates/clothing-brand/README.md) |
-| tarjetas tipo papel y cristal esmerilado | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | técnico y gráfico | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
 | tecnológico y oscuro | [`saas-platform`](../templates/saas-platform/README.md) |
 | terreno de partículas 3d | [`solar-installer`](../templates/solar-installer/README.md) |
@@ -664,17 +575,13 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | texturas de papel y cuero | [`music-artist`](../templates/music-artist/README.md) |
 | tipografía ancha (saira expandida) | [`sports-car-brand`](../templates/sports-car-brand/README.md) |
 | tipografía ancha en mayúsculas combinada con serif condensada | [`racing-driver`](../templates/racing-driver/README.md) |
-| tipografía condensada | [`construction-company`](../templates/construction-company/README.md) |
 | tipografía condensada en mayúsculas | [`gym`](../templates/gym/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md) |
-| tipografía condensada gigante con contorno blanco | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | tipografía display decorativa (tan pearl) en mayúsculas | [`vita-lenta`](../templates/vita-lenta/README.md) |
 | tipografía display enorme y fina | [`watch-maison`](../templates/watch-maison/README.md) |
 | tipografía display pixelada y monoespaciada en mayúsculas | [`craft-soda-brand`](../templates/craft-soda-brand/README.md) |
 | tipografía grotesca grande (inter tight) con interletrado ajustado | [`photography-studio`](../templates/photography-studio/README.md) |
-| tipografía manuscrita con rebote | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | tipografía pixelada y manuscrita | [`cleaning-company`](../templates/cleaning-company/README.md) |
 | tipografía sans | [`real-estate-agency`](../templates/real-estate-agency/README.md) |
-| tipografía sans compacta | [`landscaping-services`](../templates/landscaping-services/README.md) |
 | tipografía sans compacta y grande | [`clothing-brand`](../templates/clothing-brand/README.md) |
 | tipografía sans fina | [`personal-blogger`](../templates/personal-blogger/README.md) |
 | tipografía sans fina y grande | [`plumber`](../templates/plumber/README.md) |
@@ -690,7 +597,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | tipografía sans limpia | [`ai-consulting`](../templates/ai-consulting/README.md) |
 | tipografía sans moderna | [`auto-detailing`](../templates/auto-detailing/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`med-spa`](../templates/med-spa/README.md) |
 | tipografía sans-serif limpia | [`saas-platform`](../templates/saas-platform/README.md) |
-| tipografía syne + mono | [`vip-transport`](../templates/vip-transport/README.md) |
 | titulares condensados enormes | [`music-artist`](../templates/music-artist/README.md), [`pro-athlete`](../templates/pro-athlete/README.md) |
 | titulares en dos tonos (gris + negro) | [`designer-portfolio`](../templates/designer-portfolio/README.md) |
 | titulares en serif fina (instrument serif) con texto en sans | [`web-design-studio`](../templates/web-design-studio/README.md) |
@@ -698,43 +604,36 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | titulares grandes de tracking cerrado | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | titulares sans grandes con una palabra en cursiva serif | [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md) |
 | titulares serif grandes | [`boutique-hotel`](../templates/boutique-hotel/README.md) |
-| títulos sans con palabra final en serif cursiva | [`product-showcase`](../templates/product-showcase/README.md) |
 | verde salvia + verde bosque + blanco | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | vídeo a pantalla completa | [`detailing-studio`](../templates/detailing-studio/README.md) |
-| vidrio esmerilado | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
 | violeta casi negro + lila | [`saas-platform`](../templates/saas-platform/README.md) |
 
 ### Por origen
 
 | Valor | Templates |
 |---|---|
-| github-templates | [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`construction-company`](../templates/construction-company/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`vip-transport`](../templates/vip-transport/README.md) |
-| webild | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| webild | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 
 ### Por tecnología
 
 | Valor | Templates |
 |---|---|
-| css | [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`construction-company`](../templates/construction-company/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`vip-transport`](../templates/vip-transport/README.md) |
-| gsap | [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
-| html | [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`construction-company`](../templates/construction-company/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`vip-transport`](../templates/vip-transport/README.md) |
-| javascript | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`construction-company`](../templates/construction-company/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`law-firm`](../templates/law-firm/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vip-transport`](../templates/vip-transport/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
-| lenis (scroll suave) | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| gsap | [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| javascript | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| lenis (scroll suave) | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | motion (framer motion) | [`law-firm`](../templates/law-firm/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`property-developer`](../templates/property-developer/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`vita-lenta`](../templates/vita-lenta/README.md) |
-| react (build compilado) | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
-| sin build | [`burger-restaurant`](../templates/burger-restaurant/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`construction-company`](../templates/construction-company/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`vip-transport`](../templates/vip-transport/README.md) |
-| tailwind css | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| react (build compilado) | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| tailwind css | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | three.js | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`day-spa`](../templates/day-spa/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md) |
-| vite | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| vite | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 
 ### Por tipografía
 
 | Valor | Templates |
 |---|---|
 | Anton | [`gym`](../templates/gym/README.md) |
-| Archivo | [`fine-jewellery`](../templates/fine-jewellery/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md) |
+| Archivo | [`fine-jewellery`](../templates/fine-jewellery/README.md), [`racing-driver`](../templates/racing-driver/README.md) |
 | Arimo | [`gym`](../templates/gym/README.md) |
-| Barlow | [`construction-company`](../templates/construction-company/README.md) |
 | Barlow Condensed | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | Barlow Semi Condensed | [`matcha-cafe`](../templates/matcha-cafe/README.md) |
 | Big Shoulders Display | [`supplements-brand`](../templates/supplements-brand/README.md) |
@@ -742,34 +641,27 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 | DM Mono | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`pro-athlete`](../templates/pro-athlete/README.md) |
 | Familjen Grotesk | [`solar-installer`](../templates/solar-installer/README.md) |
 | Figtree | [`day-spa`](../templates/day-spa/README.md) |
-| Geist | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
-| Geist Mono | [`ai-company`](../templates/ai-company/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`vip-transport`](../templates/vip-transport/README.md) |
+| Geist | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| Geist Mono | [`ai-company`](../templates/ai-company/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`medical-clinic`](../templates/medical-clinic/README.md) |
 | IBM Plex Mono | [`saas-product`](../templates/saas-product/README.md) |
-| Instrument Serif | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`law-firm`](../templates/law-firm/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`seaside-hotel`](../templates/seaside-hotel/README.md), [`web-design-studio`](../templates/web-design-studio/README.md) |
-| Inter | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cafe-restaurant`](../templates/cafe-restaurant/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`construction-company`](../templates/construction-company/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
-| Inter Tight | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`landscaping-services`](../templates/landscaping-services/README.md), [`law-firm`](../templates/law-firm/README.md), [`luxury-real-estate`](../templates/luxury-real-estate/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| Instrument Serif | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`law-firm`](../templates/law-firm/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`web-design-studio`](../templates/web-design-studio/README.md) |
+| Inter | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| Inter Tight | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | Just Me Again Down Here | [`cleaning-company`](../templates/cleaning-company/README.md) |
 | League Gothic | [`music-artist`](../templates/music-artist/README.md), [`pro-athlete`](../templates/pro-athlete/README.md) |
 | Lexend | [`property-developer`](../templates/property-developer/README.md), [`watch-maison`](../templates/watch-maison/README.md) |
 | Manrope | [`brunch-cafe`](../templates/brunch-cafe/README.md), [`music-artist`](../templates/music-artist/README.md) |
 | Martian Mono | [`solar-installer`](../templates/solar-installer/README.md) |
-| Modak | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | Mona Sans | [`law-firm`](../templates/law-firm/README.md) |
-| Mouse Memoirs | [`burger-restaurant`](../templates/burger-restaurant/README.md) |
 | Mrs Saint Delafield | [`music-artist`](../templates/music-artist/README.md) |
 | Onest | [`management-consulting`](../templates/management-consulting/README.md) |
-| Pinyon Script | [`seaside-hotel`](../templates/seaside-hotel/README.md) |
 | Pixelify Sans | [`cleaning-company`](../templates/cleaning-company/README.md) |
-| Playfair Display | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`product-showcase`](../templates/product-showcase/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
+| Playfair Display | [`accounting-software`](../templates/accounting-software/README.md), [`ai-company`](../templates/ai-company/README.md), [`ai-consulting`](../templates/ai-consulting/README.md), [`ai-email-platform`](../templates/ai-email-platform/README.md), [`ai-ugc-creator`](../templates/ai-ugc-creator/README.md), [`auto-detailing`](../templates/auto-detailing/README.md), [`boutique-hotel`](../templates/boutique-hotel/README.md), [`brunch-cafe`](../templates/brunch-cafe/README.md), [`cleaning-company`](../templates/cleaning-company/README.md), [`clothing-brand`](../templates/clothing-brand/README.md), [`craft-soda-brand`](../templates/craft-soda-brand/README.md), [`creative-portfolio`](../templates/creative-portfolio/README.md), [`day-spa`](../templates/day-spa/README.md), [`dental-practice`](../templates/dental-practice/README.md), [`designer-portfolio`](../templates/designer-portfolio/README.md), [`detailing-studio`](../templates/detailing-studio/README.md), [`financial-planning`](../templates/financial-planning/README.md), [`fine-jewellery`](../templates/fine-jewellery/README.md), [`gym`](../templates/gym/README.md), [`hvac-management`](../templates/hvac-management/README.md), [`law-firm`](../templates/law-firm/README.md), [`management-consulting`](../templates/management-consulting/README.md), [`marketing-agency`](../templates/marketing-agency/README.md), [`matcha-cafe`](../templates/matcha-cafe/README.md), [`med-spa`](../templates/med-spa/README.md), [`medical-clinic`](../templates/medical-clinic/README.md), [`music-artist`](../templates/music-artist/README.md), [`natural-skincare`](../templates/natural-skincare/README.md), [`organic-store`](../templates/organic-store/README.md), [`perfume-brand`](../templates/perfume-brand/README.md), [`personal-blogger`](../templates/personal-blogger/README.md), [`photography-studio`](../templates/photography-studio/README.md), [`plumber`](../templates/plumber/README.md), [`plumbing-services`](../templates/plumbing-services/README.md), [`pro-athlete`](../templates/pro-athlete/README.md), [`property-developer`](../templates/property-developer/README.md), [`racing-driver`](../templates/racing-driver/README.md), [`real-estate-agency`](../templates/real-estate-agency/README.md), [`real-estate-broker`](../templates/real-estate-broker/README.md), [`roofing-company`](../templates/roofing-company/README.md), [`roofing-contractor`](../templates/roofing-contractor/README.md), [`saas-platform`](../templates/saas-platform/README.md), [`saas-product`](../templates/saas-product/README.md), [`soda-brand`](../templates/soda-brand/README.md), [`solar-installer`](../templates/solar-installer/README.md), [`sports-car-brand`](../templates/sports-car-brand/README.md), [`supplements-brand`](../templates/supplements-brand/README.md), [`travel-agency`](../templates/travel-agency/README.md), [`vita-lenta`](../templates/vita-lenta/README.md), [`watch-maison`](../templates/watch-maison/README.md), [`web-agency`](../templates/web-agency/README.md), [`web-design-agency`](../templates/web-design-agency/README.md), [`web-design-studio`](../templates/web-design-studio/README.md), [`wellness-center`](../templates/wellness-center/README.md) |
 | Playfair Display SC | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
-| Plus Jakarta Sans | [`vip-transport`](../templates/vip-transport/README.md) |
 | PT Mono | [`roofing-contractor`](../templates/roofing-contractor/README.md) |
 | Qwitcher Grypen | [`fine-jewellery`](../templates/fine-jewellery/README.md) |
 | Saira | [`sports-car-brand`](../templates/sports-car-brand/README.md) |
-| Shantell Sans | [`cafe-restaurant`](../templates/cafe-restaurant/README.md) |
 | Space Mono | [`music-artist`](../templates/music-artist/README.md) |
-| Syne | [`vip-transport`](../templates/vip-transport/README.md) |
-| Urbanist | [`luxury-real-estate`](../templates/luxury-real-estate/README.md) |
 
 
 ### Por características
@@ -866,29 +758,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Testimonios en coverflow de tarjetas tipo vídeo con nombre, pie y cita.
 - CTA con foto a pantalla completa y tarjeta, y footer con marca en marquesina, boletín y columnas de dirección, horario, contacto y redes.
 
-**[`burger-restaurant`](../templates/burger-restaurant/README.md)**
-
-- Preloader con una hamburguesa que se apila capa a capa (se omite con movimiento reducido).
-- Cabecera fija con botón de pedido, selector ES/EN y menú desplegable (bloquea el scroll, se cierra con Escape, clic fuera o al elegir un enlace).
-- Títulos gigantes divididos en líneas que suben al entrar en pantalla; `fit-text.js` reduce el tamaño si una línea no cabe.
-- Fotos con marco blanco que aparecen con efecto "pop" y flotan con parallax en escritorio.
-- Sección de locales con una ruta discontinua que une las tarjetas y un avión de papel que la recorre con el scroll.
-- Pie con enlaces de texto que "ruedan" al pasar el ratón, logotipo que ocupa todo el ancho y comida que cae al entrar en pantalla.
-- Idioma elegido por `?lang=`, elección guardada, idioma del navegador o español, sin parpadeo del texto.
-- Respeta `prefers-reduced-motion`.
-
-**[`cafe-restaurant`](../templates/cafe-restaurant/README.md)**
-
-- Barra fija con la marca (gana una píldora esmerilada al hacer scroll), selector ES/EN, botón "Reservar" y menú a pantalla completa que se despliega de arriba abajo.
-- Hero con la marca en letra manuscrita a todo el ancho (`fit-text.js`), texto que aparece palabra por palabra, vídeo enmarcado que se reproduce solo cuando está en pantalla y dos tarjetas flotantes que suben a distinta velocidad.
-- Sección "mood": las fotos siguen al cursor (o aparecen al tocar en móvil).
-- Menú con filtros por categoría (Todo, Café, Desayunos, Almuerzos, Repostería) con animación y aviso accesible del número de platos; los enlaces del pie también activan un filtro.
-- Eventos con dos tarjetas y una ancha; las fotos hacen zoom suave con el scroll.
-- Tarjeta de contacto con enlaces a WhatsApp, correo y teléfono.
-- Fondo fijo con formas difuminadas de luz y sombra.
-- Idioma elegido por `?lang=`, elección guardada, idioma del navegador o español, sin parpadeo del texto.
-- Respeta `prefers-reduced-motion` (sin vídeo, sin desplazamientos; queda el póster).
-
 **[`cleaning-company`](../templates/cleaning-company/README.md)**
 
 - Preloader con un bocadillo verde que escribe un saludo letra a letra (prop `word` de `LoaderTypingBubble`).
@@ -910,18 +779,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Rejilla de colecciones con imagen y enlace.
 - Banner de newsletter con campo de correo y botón, sobre una imagen de la tienda.
 - Pie con título, descripción, tres columnas de enlaces y la marca en letras gigantes al final.
-
-**[`construction-company`](../templates/construction-company/README.md)**
-
-- Preloader amarillo: una ventana con forma de casa pasa varias fotos mientras un contador sube de 00 a 100; después se ensancha, aplana el tejado y aterriza exactamente sobre la foto del hero. Se salta con `prefers-reduced-motion` o al entrar con un enlace a una sección (`#contacto`).
-- Títulos que aparecen palabra a palabra (`data-words`) y bloques que suben al entrar en pantalla (`data-reveal`).
-- Fotos con zoom suave ligado al scroll (1,11× → 1×, `data-zoom`).
-- Hero con tres cifras flotantes que se inclinan hacia el puntero (escritorio) y una sola tarjeta que las rota cada 3 s (móvil).
-- Barra de navegación fija que se compacta al hacer scroll; menú en tarjeta flotante por debajo de 1024 px (foco atrapado, cierre con Escape, clic fuera o enlace).
-- Servicios con descripción que aparece al pasar el ratón o con foco de teclado.
-- FAQ en acordeón (una respuesta abierta a la vez, accesible con `aria-expanded`).
-- Formulario de presupuesto con validación, honeypot anti-bots y envío a un endpoint (p. ej. Formspree) o, si no hay endpoint, apertura del correo del visitante con el mensaje listo.
-- Año del footer automático.
 
 **[`craft-soda-brand`](../templates/craft-soda-brand/README.md)**
 
@@ -1039,18 +896,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Reseñas en tarjetas con estrellas, foto, nombre y cita; preguntas frecuentes en acordeón con botón de contacto.
 - Llamada a la acción final con botón de presupuesto y botón de llamada (`tel:`); pie con imagen, columnas de enlaces y datos de contacto.
 
-**[`landscaping-services`](../templates/landscaping-services/README.md)**
-
-- Hero a pantalla completa: la foto se abre desde una ventana interior hasta ocupar todo el ancho cuando está lista; después entran la nav y los textos.
-- Tarjeta de reseña flotante en el hero (pantallas grandes).
-- Menú a pantalla completa en forma de cortina, con scroll bloqueado y resto de la página inerte mientras está abierto.
-- Selector de idioma ES/EN en la nav y en el menú. El idioma inicial se elige antes del primer pintado (`?lang=` → elección guardada → idioma del navegador → español) y se recuerda en `localStorage`.
-- Servicios en tarjetas "sticky" apiladas: la tarjeta cubierta se encoge y se desvanece.
-- Tarjetas con foto y banda desenfocada (Por qué elegirnos) y tarjetas de equipo con etiqueta translúcida.
-- FAQ en acordeón (una respuesta abierta a la vez).
-- Formulario con validación bilingüe, honeypot anti-bots y envío a un endpoint (p. ej. Formspree) o, si no hay endpoint, apertura del correo del visitante con el mensaje listo.
-- Bloques que aparecen al entrar en pantalla; año del footer automático.
-
 **[`law-firm`](../templates/law-firm/README.md)**
 
 - Preloader que dibuja trazo a trazo un monograma (el mismo que aparece como logo en la navegación) y se desvanece a los 2,6 s.
@@ -1062,18 +907,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Testimonios en abanico de tarjetas (hasta 9) que se pueden arrastrar con el ratón o el dedo.
 - FAQ en acordeón y formulario de consulta con retrato y nombre de un socio; al enviar solo muestra el mensaje de éxito (no envía datos: hay que conectarlo a un servicio).
 - Footer con lema en dos voces, trazo dibujado, foto central, enlaces de páginas y redes y enlaces legales.
-
-**[`luxury-real-estate`](../templates/luxury-real-estate/README.md)**
-
-- Preloader oscuro: la línea de marca se rellena de izquierda a derecha y una barra de progreso avanza mientras carga el vídeo del hero (máx. 8 s).
-- Hero fijo de 300vh: el vídeo avanza y retrocede con el scroll (scroll-scrubbing) mientras el texto queda anclado; el título y la entradilla aparecen palabra a palabra.
-- Menú a pantalla completa con cortinilla (clip-path), enlaces que suben escalonados, bloqueo de scroll, `Escape` para cerrar y gestión de foco.
-- Selector de idioma ES/EN: idioma elegido por `?lang=`, elección guardada, idioma del navegador o español; sin parpadeo del idioma base.
-- Frase manifiesto cuyas palabras pasan de 15 % a 100 % de opacidad con el scroll; fotos con zoom suave al cruzar la pantalla.
-- Cuadrícula de 6 propiedades con aparición escalonada.
-- Tarjeta de contacto esmerilada sobre una foto con parallax; formulario validado (modo demo o envío a un endpoint) y botón de email.
-- Pie con 4 columnas y año actualizado automáticamente.
-- `prefers-reduced-motion`: sin preloader, sin vídeo (queda el póster) y sin animaciones.
 
 **[`management-consulting`](../templates/management-consulting/README.md)**
 
@@ -1232,18 +1065,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Marquesina infinita de polaroids con pie de foto y titular animado palabra a palabra.
 - Pie con panel de cristal, menú, redes, trazo dibujado y franja de logos de patrocinadores (vacía por defecto); menú a pantalla completa con sonidos de interfaz.
 
-**[`product-showcase`](../templates/product-showcase/README.md)**
-
-- Navegación flotante sobre el hero; en móvil (< 768 px) un panel de menú animado que se cierra con enlace, botón, `Escape` o al pasar a escritorio.
-- Hero a pantalla completa con insignia de prueba social (3 avatares), título que entra palabra a palabra y botones.
-- Títulos divididos en palabras que suben al entrar en pantalla, conservando la palabra en `<em>` (serif cursiva).
-- Sección "About" con dos fotos superpuestas que se mueven en parallax a distinta velocidad.
-- Colección de 4 variantes en tarjetas con nombre, características y precio.
-- Carrusel de reseñas (anterior/siguiente, en bucle) que cambia el texto y la foto a la vez; la foto hace un ligero zoom con el scroll.
-- FAQ en acordeón (una respuesta abierta a la vez, altura animada).
-- Pie "cortina": queda fijo debajo y la página se desliza para descubrirlo.
-- Sin JS todo el contenido es visible (las animaciones solo se activan con la clase `js`); `prefers-reduced-motion` desactiva el parallax.
-
 **[`property-developer`](../templates/property-developer/README.md)**
 
 - Pantalla de carga con anillo y contador de progreso.
@@ -1337,17 +1158,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Testimonios con retrato y cita en carrusel, y FAQ en acordeón con índice numerado.
 - CTA con pantallas flotantes y palabra en marquesina, y footer con marca, eslogan y enlaces.
 
-**[`seaside-hotel`](../templates/seaside-hotel/README.md)**
-
-- Intro de unos 2,5 s: nombre letra a letra, un arco sube desde abajo y se abre a pantalla completa mostrando la foto principal (se omite con movimiento reducido o al entrar con un `#enlace`).
-- Navegación fija con insignia circular (nombre de marca en un texto curvo) y contador de progreso de lectura 00 → 100.
-- Parallax en el hero, cita de clientes que se ilumina al pasar, líneas finas que se dibujan con el scroll.
-- "Nearby places": pila de fotos fijada; cada foto barre a la anterior y el título cambia al lugar actual.
-- Slider de casas con precio, datos (huéspedes, tamaño, piscina) y autoplay con barra de cuenta atrás; slider de fotos en fundido; galería con apertura en arco.
-- Escena "The area" (≥ 1024 px): dos ventanas sobre la misma foto se unen y se abren a pantalla completa con título y cita.
-- Llamada a la acción fijada; el pie se desliza por encima. Año del copyright automático.
-- Accesible: enlace "Skip to content", sliders con `aria-roledescription`, diapositivas ocultas con `inert`, respeta `prefers-reduced-motion`; sin JS todo el contenido se lee.
-
 **[`soda-brand`](../templates/soda-brand/README.md)**
 
 - **Lata 3D fija (Three.js)** que viaja por el hero, el selector de sabores y la sección de ingredientes, con fruta flotante y un vertido animado. Necesita los modelos `.glb` originales (ver "Recursos").
@@ -1371,18 +1181,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Galería de instalaciones en pila de tarjetas con categoría y coordenadas.
 - Precios en fichas técnicas y testimonios en índice de clientes con retrato.
 - Formulario de presupuesto con baliza (al enviar solo muestra el mensaje de éxito: hay que conectarlo a un servicio) y footer con marca, coordenadas y columnas.
-
-**[`specialty-coffee-shop`](../templates/specialty-coffee-shop/README.md)**
-
-- Pantalla de carga con un trazo en espiral que se dibuja y desaparece.
-- Cabecera con botón de pedido y menú a pantalla completa.
-- Hero con la marca a todo el ancho en letra manuscrita, descripción, dos botones y vídeo con dos tarjetas de producto flotantes.
-- Menú en cuadrícula con pestañas para filtrar por categoría (Espresso, Iced, Bakery).
-- Historia en un túnel de fotos que avanza al hacer scroll, con titular y botón.
-- Galería de fotos con título por foto que se recorre con el scroll.
-- Suscripción en tres planes con foto, precio mensual, características y botón.
-- Preguntas frecuentes en filas de vidrio desplegables junto a una foto con etiqueta.
-- Barra de contacto con WhatsApp, correo y teléfono, y pie con la marca y tres columnas de enlaces.
 
 **[`sports-car-brand`](../templates/sports-car-brand/README.md)**
 
@@ -1418,18 +1216,6 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 - Seis destinos en tarjetas con etiqueta de región, descripción y botón.
 - Reseñas en tarjetas divididas (foto + cita) con destino, nombre, fecha y puntos para cambiar de reseña.
 - Formulario de contacto (nombre, correo, teléfono, destino y mensaje) junto a una imagen, y pie mínimo con la marca y redes sociales.
-
-**[`vip-transport`](../templates/vip-transport/README.md)**
-
-- Preloader que escribe la marca letra a letra (cada letra aparece primero como bloque naranja).
-- Un único `<canvas>` WebGL fijo: nube de puntos que forma un coche (hero), un aparcamiento (cobertura) y una carretera con pórticos (testimonio), con transición en polvo, barrido de luz y parallax con el ratón. Sin WebGL queda el degradado oscuro.
-- Titulares con onda de color que recorre las letras al hacer scroll (`data-wave`).
-- Cifras con odómetro (rodillos de dígitos) en la sección de cobertura.
-- Tarjetas de tarifas y pie con una "pestaña" superior recortada con `clip-path: path()`.
-- Menú lateral (por debajo de 1512 px) con foco atrapado, cierre con Escape, clic fuera o enlace.
-- FAQ en acordeón (una respuesta abierta a la vez).
-- Formulario de reserva con validación, antispam (honeypot), envío a un endpoint (p. ej. Formspree) con timeout de 15 s o, si no hay endpoint, abre el correo del visitante con la solicitud redactada.
-- Respeta `prefers-reduced-motion`.
 
 **[`vita-lenta`](../templates/vita-lenta/README.md)**
 
@@ -1504,7 +1290,7 @@ Dos tipos: **HTML estático** (origen `github-templates`: HTML + CSS + JS escrit
 
 ## Inventario de Webild (150 rutas)
 
-Fuente: https://webild-mcp-components.vercel.app/templates/ — por tipo: {"template":63,"unlisted-design-study":24,"kit-home":32,"unlisted-template":31}; por estado: {"incorporado":55,"omitido-duplicado":14,"no-incorporado":81}.
+Fuente: https://webild-mcp-components.vercel.app/templates/ — por tipo: {"template":63,"unlisted-design-study":24,"kit-home":32,"unlisted-template":31}; por estado: {"incorporado":54,"omitido-duplicado":15,"no-incorporado":81}.
 Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 
 | Ruta | Título en catálogo | Grupo | Tipo | Marca demo | Estado | Motivo |
@@ -1515,19 +1301,19 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `marketing-agency` | Marketing Agency | Live | template | Arden | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/marketing-agency. |
 | `auto-detailing` | Auto Detailing | Live | template | Elite Detail | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/auto-detailing. |
 | `boutique-hotel` | Boutique Hotel | Paused | template | Aurion | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/boutique-hotel. |
-| `coffee-shop` | Coffee Shop | Live | template | Joe's Coffee | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/cafe-restaurant. |
+| `coffee-shop` | Coffee Shop | Live | template | Joe's Coffee | omitido-duplicado | Mismo diseño ya en el repo: cafe-restaurant/ (Casa Canela, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `creative-portfolio` | Creative Portfolio | Paused | template | Alexander | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/creative-portfolio. |
 | `dental-practice` | Dental Practice | Paused | template | Cosmetic | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/dental-practice. |
 | `hvac-management` | HVAC Management | Paused | template | AirPro HVAC | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/hvac-management. |
-| `landscaping-services` | Landscaping Services | Live | template | Oakmere | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/landscaping-services. |
+| `landscaping-services` | Landscaping Services | Live | template | Oakmere | omitido-duplicado | Mismo diseño ya en el repo: landscaping-services/ (Laurel, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `detailing-studio` | Detailing Studio | Live | template | Velour | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/detailing-studio. |
-| `luxury-real-estate` | Luxury Real Estate | Live | template | — | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/luxury-real-estate. |
+| `luxury-real-estate` | Luxury Real Estate | Live | template | — | omitido-duplicado | Mismo diseño ya en el repo: luxury-real-estate/ (Albamar, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `med-spa` | Med Spa | Paused | template | Lumière Med Spa | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/med-spa. |
 | `natural-skincare` | Natural Skincare | Paused | template | Luminé | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/natural-skincare. |
 | `perfume-brand` | Perfume Brand | Paused | template | UMBRA | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/perfume-brand. |
 | `personal-blogger` | Personal Blogger | Live | template | — | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/personal-blogger. |
 | `plumbing-services` | Plumbing Services | Paused | template | FlowRight Plumbing | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/plumbing-services. |
-| `product-showcase` | Product Showcase | Paused | template | Monoblock | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/product-showcase. |
+| `product-showcase` | Product Showcase | Paused | template | Monoblock | omitido-duplicado | Mismo diseño ya en el repo: product-showcase/ (Monoform, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `real-estate-agency` | Real Estate Agency | Paused | template | — | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/real-estate-agency. |
 | `roofing-company` | Roofing Company | Paused | template | Summit Roofing | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/roofing-company. |
 | `saas-platform` | SaaS Platform | Paused | template | Flowbase | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/saas-platform. |
@@ -1549,15 +1335,15 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `oddritual` | — | — | unlisted-design-study | fairway social | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
 | `tengile` | — | — | unlisted-design-study | Marula Plains | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
 | `esr` | — | — | unlisted-design-study | Kessler Coachworks | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
-| `crav` | — | — | kit-home | Chomp | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/burger-restaurant. |
+| `crav` | — | — | kit-home | Chomp | omitido-duplicado | Mismo diseño ya en el repo: burger-restaurant/ (La Plancha, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `web-agency` | Web Agency | Paused | template | Webild | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/web-agency. |
 | `wellness-center` | Wellness Center | Paused | template | SuperHealth | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/wellness-center. |
 | `organic-store` | Organic Store | Paused | template | Groundwell | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/organic-store. |
 | `clothing-brand` | Clothing Brand | Live | template | Undertone® | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/clothing-brand. |
 | `forge` | — | — | unlisted-design-study | Halden Atelier | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
 | `pensatori` | — | — | unlisted-design-study | Northlight Studio | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
-| `terminal` | — | — | kit-home | Yardline | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/construction-company. |
-| `dockline` | — | — | kit-home | Yardline | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/vip-transport. |
+| `terminal` | — | — | kit-home | Yardline | omitido-duplicado | Mismo diseño ya en el repo: construction-company/ (Vértice, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
+| `dockline` | — | — | kit-home | Yardline | omitido-duplicado | Mismo diseño ya en el repo: vip-transport/ (Norvia, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `drift` | — | — | kit-home | Drift | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `facet` | — | — | kit-home | Facet | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `halo` | — | — | kit-home | Halo | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
@@ -1578,13 +1364,13 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `hamilton` | — | — | unlisted-template | Lewis Hamilton | omitido-duplicado | Misma página que racing-driver, incorporada sin la identidad de Lewis Hamilton como templates/racing-driver. |
 | `two300-kit` | — | — | unlisted-design-study | TWO | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. Alias de diseño de two300 / sports-car-brand. |
 | `pitlane` | — | — | kit-home | Lewis Hamilton | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
-| `era` | — | — | kit-home | Villa Solenne | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/seaside-hotel. |
+| `era` | — | — | kit-home | Villa Solenne | omitido-duplicado | Mismo diseño ya en el repo: seaside-hotel/ (Villa Marea, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `jesko` | — | — | unlisted-design-study | Halden | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
 | `makro` | — | — | kit-home | Plotline | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `hydra` | — | — | kit-home | ©Solvar | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `vectura` | — | — | unlisted-design-study | Halden | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Página no publicada en el catálogo; el slug coincide con el nombre de webs conocidas (sin verificar una a una): riesgo de copiar el diseño de un sitio existente. |
 | `nudge` | — | — | kit-home | Bramble | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
-| `joes` | — | — | kit-home | Joe's Coffee | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/cafe-restaurant (kit del coffee-shop). |
+| `joes` | — | — | kit-home | Joe's Coffee | omitido-duplicado | Mismo diseño ya en el repo: cafe-restaurant/ (Casa Canela, en la raíz) (kit del coffee-shop). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `brew` | — | — | kit-home | Fieldwater | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `more` | — | — | kit-home | Verde | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `resend` | — | — | kit-home | Kestrel | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
@@ -1601,9 +1387,9 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `zenith` | — | — | kit-home | — | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `horizon` | — | — | unlisted-template | Solvia Journeys | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `haven` | — | — | unlisted-template | Casa Solenne | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
-| `burger-restaurant` | Burger Restaurant | Live | template | Stack Shack | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/burger-restaurant. |
+| `burger-restaurant` | Burger Restaurant | Live | template | Stack Shack | omitido-duplicado | Mismo diseño ya en el repo: burger-restaurant/ (La Plancha, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `brunch-cafe` | Brunch Cafe | Live | template | Marigold | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/brunch-cafe. |
-| `specialty-coffee-shop` | Specialty Coffee Shop | Paused | template | Little Ember | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/specialty-coffee-shop. Variante cercana de templates/cafe-restaurant. |
+| `specialty-coffee-shop` | Specialty Coffee Shop | Paused | template | Little Ember | omitido-duplicado | Variante cercana de cafe-restaurant (78 % de secciones en común). Se incorporó el 2026-11-25 y se borró el 2026-12-11 por duplicada, por decisión del dueño. |
 | `craft-soda-brand` | Craft Soda Brand | Live | template | Funkel | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/craft-soda-brand. |
 | `skincare-brand` | — | — | unlisted-template | Sorrel | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `finance-software` | — | — | unlisted-template | Tidemark | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
@@ -1613,7 +1399,7 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `gym` | Gym | Live | template | Northbar | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/gym. |
 | `designer-portfolio` | Designer Portfolio | Live | template | Romet Kriks | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/designer-portfolio. |
 | `beach-resort` | — | — | unlisted-template | Hotel Alcaria | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Variante cercana de templates/seaside-hotel (89% con seaside-hotel): si se reconstruye, solo aporta el contenido de otro sector. |
-| `construction-company` | Construction Company | Live | template | Kestrel | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/construction-company. |
+| `construction-company` | Construction Company | Live | template | Kestrel | omitido-duplicado | Mismo diseño ya en el repo: construction-company/ (Vértice, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `port-logistics` | — | — | unlisted-template | Harbourline | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Variante cercana de templates/vip-transport (91% con logistics-company): si se reconstruye, solo aporta el contenido de otro sector. |
 | `private-aviation` | — | — | unlisted-template | Aurelio Vance Aviation | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `payments-api` | — | — | unlisted-template | Ledgerline | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
@@ -1643,7 +1429,7 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `real-estate-broker` | Real Estate Broker | Live | template | Northgate | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/real-estate-broker. |
 | `barbershop` | — | — | unlisted-template | Ironside | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. |
 | `wedding-venue` | — | — | unlisted-template | Finca Alcaria | no-incorporado | Sin código fuente accesible (solo JS compilado y minificado) ni licencia de reutilización; pendiente de decisión del dueño. Variante cercana de templates/seaside-hotel (80% con seaside-hotel): si se reconstruye, solo aporta el contenido de otro sector. |
-| `logistics-company` | Logistics Company | Live | template | Ridgeway | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/vip-transport. |
+| `logistics-company` | Logistics Company | Live | template | Ridgeway | omitido-duplicado | Mismo diseño ya en el repo: vip-transport/ (Norvia, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `saas-product` | SaaS Product | Live | template | Keel | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/saas-product. |
 | `web-design-agency` | Web Design Agency | Live | template | Northlane Studio | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/web-design-agency. |
 | `medical-clinic` | Medical Clinic | Live | template | Larkfield Medical | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/medical-clinic. |
@@ -1652,7 +1438,7 @@ Motivos y decisión pendiente: `docs/LICENCIAS.md` y `docs/DUPLICADOS.md`.
 | `ai-company` | AI Company | Live | template | Clearline | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/ai-company. |
 | `supplements-brand` | Supplements Brand | Live | template | Morrow | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/supplements-brand. |
 | `matcha-cafe` | Matcha Cafe | Live | template | Kumo | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/matcha-cafe. |
-| `seaside-hotel` | Seaside Hotel | Live | template | Villa Solenne | omitido-duplicado | Mismo diseño ya en la biblioteca: templates/seaside-hotel. |
+| `seaside-hotel` | Seaside Hotel | Live | template | Villa Solenne | omitido-duplicado | Mismo diseño ya en el repo: seaside-hotel/ (Villa Marea, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada. |
 | `management-consulting` | Management Consulting | Live | template | Ashby Hale | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/management-consulting. |
 | `jettas` | Pro Athlete | Paused | template | — | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/pro-athlete. |
 | `drake` | Music Artist | Live | template | Drake | incorporado | Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/music-artist. |

@@ -4,10 +4,11 @@ Templates de una página, sin marca, listos para adaptarlos a un negocio nuevo. 
 animaciones y las interacciones del original; los textos, las imágenes y los datos de contacto son valores de
 ejemplo fáciles de reemplazar.
 
-- **Qué hay:** 63 templates. Índice por categoría, negocio, estilo, tecnología y características en
+- **Qué hay:** 54 templates. Índice por categoría, negocio, estilo, tecnología y características en
   [`catalog/README.md`](catalog/README.md).
-  - 8 en **HTML estático** (origen `jeffrymesonm/templates`): todo el código es editable.
-  - 55 **builds compilados de React** extraídos de Webild: el contenido se edita en `assets/page.js`.
+  - Los 8 en **HTML estático** (origen `jeffrymesonm/templates`) ya no están aquí: eran copias sin marca de los
+    templates de la raíz del repo y se borraron por duplicados (ver [`docs/DUPLICADOS.md`](docs/DUPLICADOS.md)).
+  - 54 **builds compilados de React** extraídos de Webild: el contenido se edita en `assets/page.js`.
 - **Reglas comunes:** [`docs/CONVENCIONES.md`](docs/CONVENCIONES.md).
 - **Antes de usar uno con un cliente:** lee [`docs/LICENCIAS.md`](docs/LICENCIAS.md). Ninguna fuente concede licencia,
   y los de Webild son código de Webild copiado para uso interno.

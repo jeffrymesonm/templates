@@ -168,7 +168,7 @@
   "remoteImages": 26,
   "localEquivalent": "cafe-restaurant",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/cafe-restaurant."
+  "reason": "Mismo diseño ya en el repo: cafe-restaurant/ (Casa Canela, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "creative-portfolio",
@@ -269,7 +269,7 @@
   "remoteImages": 19,
   "localEquivalent": "landscaping-services",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/landscaping-services."
+  "reason": "Mismo diseño ya en el repo: landscaping-services/ (Laurel, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "detailing-studio",
@@ -313,7 +313,7 @@
   "remoteImages": 10,
   "localEquivalent": "luxury-real-estate",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/luxury-real-estate."
+  "reason": "Mismo diseño ya en el repo: luxury-real-estate/ (Albamar, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "med-spa",
@@ -456,7 +456,7 @@
   "remoteImages": 13,
   "localEquivalent": "product-showcase",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/product-showcase."
+  "reason": "Mismo diseño ya en el repo: product-showcase/ (Monoform, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "real-estate-agency",
@@ -1015,7 +1015,7 @@
   "remoteImages": 0,
   "localEquivalent": "burger-restaurant",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/burger-restaurant."
+  "reason": "Mismo diseño ya en el repo: burger-restaurant/ (La Plancha, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "web-agency",
@@ -1189,7 +1189,7 @@
   "remoteImages": 0,
   "localEquivalent": "construction-company",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/construction-company."
+  "reason": "Mismo diseño ya en el repo: construction-company/ (Vértice, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "dockline",
@@ -1218,7 +1218,7 @@
   "remoteImages": 0,
   "localEquivalent": "vip-transport",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/vip-transport."
+  "reason": "Mismo diseño ya en el repo: vip-transport/ (Norvia, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "drift",
@@ -1774,7 +1774,7 @@
   "remoteImages": 0,
   "localEquivalent": "seaside-hotel",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/seaside-hotel."
+  "reason": "Mismo diseño ya en el repo: seaside-hotel/ (Villa Marea, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "jesko",
@@ -1950,7 +1950,7 @@
   "remoteImages": 26,
   "localEquivalent": "cafe-restaurant",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/cafe-restaurant (kit del coffee-shop)."
+  "reason": "Mismo diseño ya en el repo: cafe-restaurant/ (Casa Canela, en la raíz) (kit del coffee-shop). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "brew",
@@ -2473,7 +2473,7 @@
   "remoteImages": 23,
   "localEquivalent": "burger-restaurant",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/burger-restaurant."
+  "reason": "Mismo diseño ya en el repo: burger-restaurant/ (La Plancha, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "brunch-cafe",
@@ -2523,8 +2523,8 @@
   ],
   "remoteImages": 9,
   "localEquivalent": "specialty-coffee-shop",
-  "status": "incorporado",
-  "reason": "Extraído el 2026-11-25 (build compilado, sin marca) por decisión del dueño: templates/specialty-coffee-shop. Variante cercana de templates/cafe-restaurant.",
+  "status": "omitido-duplicado",
+  "reason": "Variante cercana de cafe-restaurant (78 % de secciones en común). Se incorporó el 2026-11-25 y se borró el 2026-12-11 por duplicada, por decisión del dueño.",
   "variantOf": "cafe-restaurant"
  },
  {
@@ -2778,7 +2778,7 @@
   "remoteImages": 17,
   "localEquivalent": "construction-company",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/construction-company."
+  "reason": "Mismo diseño ya en el repo: construction-company/ (Vértice, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "port-logistics",
@@ -3554,7 +3554,7 @@
   "remoteImages": 5,
   "localEquivalent": "vip-transport",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/vip-transport."
+  "reason": "Mismo diseño ya en el repo: vip-transport/ (Norvia, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "saas-product",
@@ -3791,7 +3791,7 @@
   "remoteImages": 17,
   "localEquivalent": "seaside-hotel",
   "status": "omitido-duplicado",
-  "reason": "Mismo diseño ya en la biblioteca: templates/seaside-hotel."
+  "reason": "Mismo diseño ya en el repo: seaside-hotel/ (Villa Marea, en la raíz). La copia sin marca de la biblioteca se borró el 2026-12-11 por duplicada."
  },
  {
   "slug": "management-consulting",

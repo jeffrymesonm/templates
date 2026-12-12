@@ -52,3 +52,22 @@ secciones en común con un diseño de la biblioteca estática (se incorporaron i
 Además, en Webild varias páginas comparten kit entre sí. Por ejemplo, `medical-clinic`, `dental-clinic` y
 `regenerative-farm` usan el mismo kit. El catálogo (`catalog/webild-inventory.json`, campo `sectionComponents`)
 permite agruparlas antes de elegir.
+
+## 5. Duplicados borrados de la biblioteca (2026-12-11)
+
+Por decisión del dueño se borraron nueve templates de la biblioteca que repetían en la galería un diseño que ya
+estaba en ella:
+
+| Borrado | Motivo |
+|---|---|
+| `burger-restaurant` | Copia sin marca de `burger-restaurant/` (La Plancha), en la raíz del repo |
+| `cafe-restaurant` | Copia sin marca de `cafe-restaurant/` (Casa Canela), en la raíz del repo |
+| `construction-company` | Copia sin marca de `construction-company/` (Vértice), en la raíz del repo |
+| `landscaping-services` | Copia sin marca de `landscaping-services/` (Laurel), en la raíz del repo |
+| `luxury-real-estate` | Copia sin marca de `luxury-real-estate/` (Albamar), en la raíz del repo |
+| `product-showcase` | Copia sin marca de `product-showcase/` (Monoform), en la raíz del repo |
+| `seaside-hotel` | Copia sin marca de `seaside-hotel/` (Villa Marea), en la raíz del repo |
+| `vip-transport` | Copia sin marca de `vip-transport/` (Norvia), en la raíz del repo |
+| `specialty-coffee-shop` | Variante de Webild muy parecida a `cafe-restaurant` (78 % de secciones en común) |
+
+Con esto la biblioteca solo tiene los 54 builds de Webild. Para recuperar uno de los borrados: `git checkout edb9b35 -- library/templates/<id>`.

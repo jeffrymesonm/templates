@@ -86,7 +86,7 @@ window.SHOWCASE_TEMPLATES = [
     languages: 'Inglés',
     stage: '#cfd4d6'
   },
-  // ---- Biblioteca sin marca (library/templates): 63 templates listos para adaptar a cualquier negocio ----
+  // ---- Biblioteca sin marca (library/templates): 54 templates listos para adaptar a cualquier negocio ----
   {
     id: 'marketing-agency',
     folder: 'library/templates/marketing-agency',
@@ -169,15 +169,6 @@ window.SHOWCASE_TEMPLATES = [
     stage: '#f6fbf8'
   },
   {
-    id: 'construction-company',
-    folder: 'library/templates/construction-company',
-    name: 'Empresa de construcción',
-    industry: 'Hogar, construcción y oficios · servicios / construcción',
-    description: 'Landing oscura para una constructora, con preloader en forma de casa que se abre en la foto del hero, tarjetas de cristal y acento amarillo de obra.',
-    languages: 'Español',
-    stage: '#f4b41a'
-  },
-  {
     id: 'hvac-management',
     folder: 'library/templates/hvac-management',
     name: 'Empresa de climatización',
@@ -185,15 +176,6 @@ window.SHOWCASE_TEMPLATES = [
     description: 'Landing clara y de confianza para una empresa de climatización: hero sobre foto a pantalla completa con avatares de clientes, servicios en tarjetas con imagen, proceso en línea de tiempo y llamada a la acción con teléfono.',
     languages: 'Inglés',
     stage: '#f8fafc'
-  },
-  {
-    id: 'landscaping-services',
-    folder: 'library/templates/landscaping-services',
-    name: 'Paisajismo y jardinería',
-    industry: 'Hogar, construcción y oficios · servicios / paisajismo y jardinería',
-    description: 'Landing bilingüe (ES/EN) para una empresa de paisajismo, en tonos tierra, con hero a pantalla completa que se abre al cargar y servicios en tarjetas apiladas que se superponen con el scroll.',
-    languages: 'Español e inglés',
-    stage: '#1e2a22'
   },
   {
     id: 'plumber',
@@ -250,15 +232,6 @@ window.SHOWCASE_TEMPLATES = [
     stage: '#0f1010'
   },
   {
-    id: 'seaside-hotel',
-    folder: 'library/templates/seaside-hotel',
-    name: 'Hotel boutique junto al mar',
-    industry: 'Hoteles y viajes · hotel',
-    description: 'Landing de una página para un hotel pequeño o alquiler de villas, con intro animada en arco, escenas fijadas al scroll y sliders en bucle.',
-    languages: 'Inglés',
-    stage: '#340c24'
-  },
-  {
     id: 'travel-agency',
     folder: 'library/templates/travel-agency',
     name: 'Agencia de viajes de lujo',
@@ -266,15 +239,6 @@ window.SHOWCASE_TEMPLATES = [
     description: 'Landing para una agencia de viajes a medida: hero con carrusel de fotos a pantalla completa y la marca en letras gigantes, servicios con imagen, proceso en tres pasos con móvil y destinos en tarjetas.',
     languages: 'Inglés',
     stage: '#f6f0e9'
-  },
-  {
-    id: 'luxury-real-estate',
-    folder: 'library/templates/luxury-real-estate',
-    name: 'Inmobiliaria de lujo',
-    industry: 'Inmobiliaria · inmobiliaria',
-    description: 'Landing bilingüe (español / inglés) para una inmobiliaria de alto nivel, con un hero de vídeo que avanza al hacer scroll y títulos que se rellenan palabra a palabra.',
-    languages: 'Español e inglés',
-    stage: '#e6dccb'
   },
   {
     id: 'property-developer',
@@ -394,15 +358,6 @@ window.SHOWCASE_TEMPLATES = [
     stage: '#f5f5f5'
   },
   {
-    id: 'product-showcase',
-    folder: 'library/templates/product-showcase',
-    name: 'Escaparate de producto',
-    industry: 'Marcas y tiendas · producto',
-    description: 'Landing en inglés para presentar una línea de producto físico, con hero a pantalla completa, colección en tarjetas, carrusel de reseñas y un pie que se descubre bajo la página.',
-    languages: 'Inglés',
-    stage: '#cfd4d6'
-  },
-  {
     id: 'watch-maison',
     folder: 'library/templates/watch-maison',
     name: 'Relojería de lujo',
@@ -419,24 +374,6 @@ window.SHOWCASE_TEMPLATES = [
     description: 'Landing cálida y divertida para una cafetería de brunch, con el nombre en serif gigante sobre una ventana de foto, polaroids dispersas, pegatinas giratorias y reseñas en carrusel de vídeo.',
     languages: 'Inglés',
     stage: '#f8f5e9'
-  },
-  {
-    id: 'burger-restaurant',
-    folder: 'library/templates/burger-restaurant',
-    name: 'Hamburguesería',
-    industry: 'Restauración y bebidas · restaurante',
-    description: 'Landing bilingüe para una hamburguesería: colores intensos, títulos gigantes con contorno, olas entre secciones y un avión de papel que recorre los locales al hacer scroll.',
-    languages: 'Español e inglés',
-    stage: '#ffd750'
-  },
-  {
-    id: 'cafe-restaurant',
-    folder: 'library/templates/cafe-restaurant',
-    name: 'Cafetería-restaurante',
-    industry: 'Restauración y bebidas · restaurante',
-    description: 'Landing bilingüe para una cafetería: tonos crema y café, letra manuscrita gigante, vídeo enmarcado, fotos que siguen al cursor y menú filtrable por categorías.',
-    languages: 'Español e inglés',
-    stage: '#ede7db'
   },
   {
     id: 'craft-soda-brand',
@@ -464,15 +401,6 @@ window.SHOWCASE_TEMPLATES = [
     description: 'Tienda de una página para una marca de bebidas en lata, con una lata 3D en tiempo real que acompaña el scroll, titulares serif gigantes que se destapan letra a letra y un selector de sabores que cambia el color de toda la sección.',
     languages: 'Inglés',
     stage: '#fcfcfc'
-  },
-  {
-    id: 'specialty-coffee-shop',
-    folder: 'library/templates/specialty-coffee-shop',
-    name: 'Cafetería de especialidad cálida',
-    industry: 'Restauración y bebidas · restaurante / cafetería',
-    description: 'Landing para una cafetería o tostador: la marca en letra manuscrita gigante, vídeo con tarjetas flotantes, menú con filtros, un túnel de fotos al hacer scroll y club de suscripción de café.',
-    languages: 'Inglés',
-    stage: '#f5f0e8'
   },
   {
     id: 'vita-lenta',
@@ -644,14 +572,5 @@ window.SHOWCASE_TEMPLATES = [
     description: 'Landing oscura para un producto de software con una forma 3D brillante que gira y se encoge con el scroll, títulos que entran palabra a palabra y secciones numeradas al estilo índice.',
     languages: 'Inglés',
     stage: '#000'
-  },
-  {
-    id: 'vip-transport',
-    folder: 'library/templates/vip-transport',
-    name: 'Transporte privado VIP',
-    industry: 'Transporte · transporte',
-    description: 'Landing de una página para una empresa de chofer privado o traslados, con un fondo de partículas WebGL que se transforma de coche a aparcamiento y a carretera al hacer scroll.',
-    languages: 'Español',
-    stage: '#08090a'
   }
 ];
